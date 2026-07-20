@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Hey Tablo · AirDrop Emotional Menu V3.4</title>
+  <title>Hey Tablo · Multilingual V4.3</title>
   <style>
     :root{
       --blue:#0878f9;--blue-dark:#0067e5;--ink:#121212;--muted:#737373;
@@ -2014,7 +2014,7 @@
 
 
   <style id="v394-cream-taste-style">
-    /* V3.9.4 · cream-toned recommendation taste panel */
+    /* V4.0 · cream-toned recommendation taste panel */
     .iosControlArea[data-mode="tastePanel"] .unifiedComposerShell,
     .iosControlArea.panelOpen[data-mode="tastePanel"] .unifiedComposerShell{
       background:linear-gradient(180deg,#fffdf8 0%,#fbf7ef 100%) !important;
@@ -2090,6 +2090,188 @@
       .tonePanel .byScores{min-height:29px !important}
     }
   </style>
+
+
+  
+<style id="v41-glass-taste-style">
+  /* V4.1 · frosted glass taste panel */
+  .iosControlArea[data-mode="tastePanel"] .unifiedComposerShell,
+  .iosControlArea.panelOpen[data-mode="tastePanel"] .unifiedComposerShell{
+    background:linear-gradient(180deg,rgba(255,251,245,.88) 0%,rgba(247,238,225,.84) 100%) !important;
+    border:1px solid rgba(191,158,115,.22) !important;
+    border-radius:14px !important;
+    box-shadow:0 18px 38px rgba(109,85,53,.14), inset 0 1px 0 rgba(255,255,255,.62) !important;
+    backdrop-filter:blur(22px) saturate(1.18) !important;
+    -webkit-backdrop-filter:blur(22px) saturate(1.18) !important;
+  }
+  .iosControlArea[data-mode="tastePanel"] .splitToolbarRow,
+  .iosControlArea[data-mode="tastePanel"] .composerDock{
+    background:linear-gradient(180deg,rgba(255,250,242,.92) 0%,rgba(248,239,227,.84) 100%) !important;
+    border-bottom:1px solid rgba(185,154,111,.16) !important;
+    backdrop-filter:blur(18px) saturate(1.12) !important;
+    -webkit-backdrop-filter:blur(18px) saturate(1.12) !important;
+  }
+  .directoryTab[data-directory-target="tastePanel"].active,
+  .splitToolButton[data-directory-target="tastePanel"].active,
+  .stableToolButton[data-stable-mode="taste"].active{
+    background:linear-gradient(180deg,rgba(252,243,226,.95) 0%,rgba(244,227,195,.92) 100%) !important;
+    color:#745531 !important;
+    border-color:rgba(188,149,95,.34) !important;
+    box-shadow:0 8px 18px rgba(139,106,62,.12), inset 0 1px 0 rgba(255,255,255,.65) !important;
+  }
+  .tonePanel{
+    background:linear-gradient(180deg,rgba(255,252,247,.70) 0%,rgba(249,241,230,.64) 100%) !important;
+    border:1px solid rgba(197,169,128,.16) !important;
+    border-radius:14px !important;
+    padding:12px !important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.55) !important;
+    backdrop-filter:blur(20px) saturate(1.1) !important;
+    -webkit-backdrop-filter:blur(20px) saturate(1.1) !important;
+  }
+  .tonePanel .mixerHead{margin-bottom:10px !important; align-items:center !important;}
+  .tonePanel .mixerHead strong{color:#56432d !important; font-size:13px !important; letter-spacing:.01em !important}
+  .tonePanel .mixerHead p{color:#8f7860 !important; font-size:10px !important; margin-top:2px !important}
+  .tonePanel .reset{
+    background:rgba(255,255,255,.46) !important;
+    color:#846242 !important;
+    border:1px solid rgba(191,160,119,.28) !important;
+    border-radius:10px !important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.55) !important;
+    backdrop-filter:blur(12px) !important;
+    -webkit-backdrop-filter:blur(12px) !important;
+  }
+  .tonePanel .pickerGrid{gap:8px !important}
+  .tonePanel .picker{
+    display:grid !important;
+    grid-template-columns:78px minmax(0,1fr) !important;
+    align-items:center !important;
+    gap:8px !important;
+    padding:9px 10px !important;
+    background:linear-gradient(180deg,rgba(255,255,255,.42) 0%,rgba(255,249,242,.30) 100%) !important;
+    border:1px solid rgba(194,165,124,.24) !important;
+    border-radius:10px !important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.58), 0 4px 12px rgba(139,106,62,.05) !important;
+    backdrop-filter:blur(14px) saturate(1.08) !important;
+    -webkit-backdrop-filter:blur(14px) saturate(1.08) !important;
+  }
+  .tonePanel .pickerLabel{display:grid !important; gap:2px !important; margin:0 !important}
+  .tonePanel .pickerLabel strong{color:#5f4a34 !important; font-size:11px !important; line-height:1.1 !important}
+  .tonePanel .pickerLabel span{color:#9b846a !important; font-size:9px !important; line-height:1.1 !important}
+  .tonePanel .choices{gap:5px !important}
+  .tonePanel .choices button{
+    min-width:0 !important;
+    min-height:31px !important;
+    padding:4px 2px !important;
+    border-radius:8px !important;
+    border:1px solid rgba(191,160,119,.24) !important;
+    background:rgba(255,255,255,.52) !important;
+    color:#735f49 !important;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.60) !important;
+    backdrop-filter:blur(10px) !important;
+    -webkit-backdrop-filter:blur(10px) !important;
+    transition:transform .16s ease, background .16s ease, border-color .16s ease, box-shadow .16s ease, color .16s ease !important;
+  }
+  .tonePanel .choices button:hover{
+    background:rgba(255,248,238,.76) !important;
+    border-color:rgba(190,154,107,.34) !important;
+  }
+  .tonePanel .choices button:active{transform:scale(.98) !important}
+  .tonePanel .choices button.active{
+    background:linear-gradient(180deg,rgba(245,226,187,.98) 0%,rgba(232,201,143,.98) 100%) !important;
+    border-color:rgba(191,149,89,.55) !important;
+    color:#5a401f !important;
+    box-shadow:0 6px 14px rgba(167,127,69,.15), inset 0 1px 0 rgba(255,255,255,.62) !important;
+    font-weight:760 !important;
+  }
+  .tonePanel .byScores{
+    margin-top:10px !important;
+    min-height:36px !important;
+    border-radius:10px !important;
+    border:1px solid rgba(182,142,86,.36) !important;
+    background:linear-gradient(180deg,rgba(214,180,122,.96) 0%,rgba(193,151,89,.96) 100%) !important;
+    color:#fffdf9 !important;
+    box-shadow:0 10px 18px rgba(145,107,56,.16), inset 0 1px 0 rgba(255,255,255,.28) !important;
+    font-weight:720 !important;
+    letter-spacing:.01em !important;
+  }
+  .tonePanel .byScores:disabled{
+    background:rgba(231,222,209,.72) !important;
+    border-color:rgba(202,190,175,.46) !important;
+    color:#a08e79 !important;
+    box-shadow:none !important;
+  }
+  @media (max-width: 720px){
+    .tonePanel{padding:10px !important; border-radius:12px !important}
+    .tonePanel .picker{grid-template-columns:66px minmax(0,1fr) !important; padding:8px 8px !important; border-radius:9px !important; gap:6px !important}
+    .tonePanel .pickerLabel strong{font-size:10.5px !important}
+    .tonePanel .pickerLabel span{font-size:8.5px !important}
+    .tonePanel .choices button{min-height:28px !important; font-size:9px !important; border-radius:7px !important}
+    .tonePanel .byScores{min-height:34px !important; border-radius:9px !important}
+    .tonePanel .reset{border-radius:9px !important}
+  }
+</style>
+
+
+<style id="v40-apple-fluid-style">
+    :root{font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","SF Pro Display","Helvetica Neue","PingFang SC",system-ui,sans-serif;font-optical-sizing:auto;--v40-blue:#0a84ff;--v40-text:#111114;--v40-secondary:#6e6e73}
+    *,*::before,*::after{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%;text-size-adjust:100%;background:#eef2f6}
+    body{color:var(--v40-text);letter-spacing:0;-webkit-tap-highlight-color:transparent}
+    button,a,input{font:inherit}button,a{touch-action:manipulation}
+    button:active,.stableQuickChip:active,.libraryEpisode:active,.cardSwitcher button:active,.dropActions a:active{transform:scale(.97);transition:transform 100ms ease-out!important}
+    button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid rgba(10,132,255,.26);outline-offset:2px}
+    .chat{border:1px solid rgba(255,255,255,.72)!important;background:rgba(247,249,252,.82)!important;box-shadow:0 22px 60px rgba(20,30,45,.12)!important}
+    .iosChatHead{background:rgba(248,250,252,.72)!important;border-bottom:0!important;box-shadow:0 10px 22px rgba(42,52,68,.045)!important;backdrop-filter:blur(22px) saturate(180%)!important;-webkit-backdrop-filter:blur(22px) saturate(180%)!important}
+    .chatIdentity strong{letter-spacing:-.018em!important}.chatIdentity small{letter-spacing:.01em!important;color:var(--v40-secondary)!important}
+    .stream{-webkit-overflow-scrolling:touch;overscroll-behavior-y:contain;scrollbar-width:none}.stream::-webkit-scrollbar{display:none}.bubble{letter-spacing:0!important;line-height:1.48!important}
+    .airdropStageShell{touch-action:pan-y;user-select:none;-webkit-user-select:none}
+    .airdropCard{border:1px solid rgba(255,255,255,.8)!important;border-radius:14px!important;background:rgba(255,255,255,.92)!important;box-shadow:0 16px 40px rgba(20,30,45,.10)!important;will-change:auto}
+    .airdropStage.isSwiping .airdropCard{transition:none!important}.dropMedia{border-radius:9px!important}.dropHeader h3{letter-spacing:-.025em!important}.dropBody h2{letter-spacing:-.018em!important}
+    .dropBullets.xhsBullets li{background:rgba(246,248,251,.92)!important;border:1px solid rgba(60,60,67,.07)!important;border-radius:9px!important}.dropBullets.xhsBullets b{letter-spacing:.005em!important}
+    .dropActions{border-top:1px solid rgba(60,60,67,.10)!important}.dropActions button,.dropActions a{color:var(--v40-blue)!important;background:rgba(255,255,255,.72)!important}.dropActions button{border-right:1px solid rgba(60,60,67,.10)!important}
+    .stageArrow{width:34px!important;height:34px!important;border-radius:50%!important;background:rgba(255,255,255,.72)!important;border:1px solid rgba(255,255,255,.86)!important;color:#4f5968!important;box-shadow:0 8px 20px rgba(15,23,42,.08)!important;backdrop-filter:blur(18px) saturate(170%)!important;-webkit-backdrop-filter:blur(18px) saturate(170%)!important}
+    .stageArrow.active{color:var(--v40-blue)!important;background:rgba(235,245,255,.9)!important}.cardSwitcher button{border-color:rgba(60,60,67,.10)!important;background:rgba(255,255,255,.62)!important}.cardSwitcher button.active{background:#17171a!important;color:#fff!important;border-color:#17171a!important}
+    .stableComposer{background:linear-gradient(180deg,rgba(240,244,248,0),rgba(240,244,248,.84) 28%,rgba(240,244,248,.98))!important;border-top:0!important;backdrop-filter:blur(18px) saturate(175%)!important;-webkit-backdrop-filter:blur(18px) saturate(175%)!important}
+    .stableComposerShell{background:rgba(255,255,255,.82)!important;border:1px solid rgba(255,255,255,.82)!important;border-radius:13px!important;box-shadow:0 10px 28px rgba(20,30,45,.09)!important;backdrop-filter:blur(20px) saturate(180%)!important;-webkit-backdrop-filter:blur(20px) saturate(180%)!important}
+    .stableToolRow{border-bottom:0!important;padding-bottom:3px!important}.stableToolButton{min-height:29px!important;border-radius:9px!important;background:rgba(246,247,249,.86)!important;border-color:rgba(60,60,67,.08)!important;color:#687180!important;transition:transform 100ms ease-out,background 160ms ease,color 160ms ease!important}.stableToolButton.active{background:rgba(231,242,255,.96)!important;color:var(--v40-blue)!important;border-color:rgba(10,132,255,.16)!important}
+    .stablePanel{background:rgba(255,255,255,.80)!important;border-bottom:0!important}.stableQuickChip{border-radius:11px!important;background:rgba(246,247,249,.9)!important;border-color:rgba(60,60,67,.08)!important;color:#353b45!important;transition:transform 100ms ease-out,background 160ms ease!important}
+    .stableInputForm{padding-top:4px!important}.stableInputForm input{border-radius:10px!important;background:rgba(246,247,249,.96)!important;border-color:rgba(60,60,67,.09)!important;box-shadow:none!important}.stableInputForm input:focus{background:#fff!important;border-color:rgba(10,132,255,.26)!important;box-shadow:0 0 0 3px rgba(10,132,255,.08)!important}.stableInputForm button{border-radius:10px!important;background:linear-gradient(180deg,#3b9cff,#0a84ff)!important;box-shadow:0 6px 14px rgba(10,132,255,.22)!important}
+    .stablePanel[data-stable-panel="taste"]{background:linear-gradient(180deg,#fffdf7,#fbf4e8)!important}.stableTasteRow{background:rgba(255,250,241,.75);border:1px solid rgba(156,117,67,.12);border-radius:10px;padding:5px 6px}.stableTasteChoices button{background:#fffdf8!important;border-color:#eadcca!important;color:#75634f!important}.stableTasteChoices button.active{background:linear-gradient(180deg,#edd7ae,#dfbd7f)!important;border-color:#d0a762!important;color:#4d381f!important}.stableTasteApply{background:linear-gradient(180deg,#c8a16d,#ae7d42)!important}
+    @media(max-width:720px){
+      .iosStatusBar{display:none!important}html,body{height:var(--hey-app-height,100dvh)!important;overflow:hidden!important}.shell{height:var(--hey-app-height,100dvh)!important;min-height:var(--hey-app-height,100dvh)!important}.chat{height:var(--hey-app-height,100dvh)!important;min-height:var(--hey-app-height,100dvh)!important;max-height:var(--hey-app-height,100dvh)!important;transform:none!important}
+      .iosChatHead{min-height:54px!important;padding:6px 8px!important}.iosAvatar{width:40px!important;height:40px!important}.chatIdentity strong{font-size:14px!important}.stream{padding:6px 4px 3px!important}
+      .airdropStageShell{grid-template-columns:32px minmax(0,1fr) 32px!important;gap:4px!important}.airdropStage{padding:3px 1px 9px 0!important}.airdropCard{border-radius:12px!important}.dropMedia{border-radius:8px!important}
+      .stableComposer{padding:4px 4px calc(5px + env(safe-area-inset-bottom))!important}.stableComposerShell{border-radius:12px!important}.stableInputForm input{font-size:16px!important;height:38px!important}.stableInputForm button{width:34px!important;height:34px!important}.stableToolButton{font-size:10px!important;min-height:28px!important}.stableQuickChip{font-size:10px!important;min-height:29px!important}.dropActions button,.dropActions a{min-height:36px!important}
+    }
+    @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.airdropCard{transform:none!important}}
+    @media(prefers-reduced-transparency:reduce){.iosChatHead,.stableComposer,.stableComposerShell,.stageArrow{backdrop-filter:none!important;-webkit-backdrop-filter:none!important;background:#fff!important}}
+    @media(prefers-contrast:more){.chat,.airdropCard,.stableComposerShell,.stableToolButton,.stableQuickChip{border-color:rgba(0,0,0,.42)!important}.dropBullets.xhsBullets li{border-color:rgba(0,0,0,.28)!important}}
+  </style>
+
+
+<style id="v43-language-style">
+  .iosChatHead{grid-template-columns:38px 44px minmax(0,1fr) 34px 38px!important;gap:8px!important}
+  .languageButton{width:32px!important;height:32px!important;border-radius:10px!important;font-size:10px!important;font-weight:750!important;letter-spacing:-.01em!important}
+  .languageMenu{position:fixed;z-index:480;top:58px;right:max(10px,env(safe-area-inset-right));display:grid;gap:4px;min-width:148px;padding:7px;border:1px solid rgba(255,255,255,.72);border-radius:13px;background:rgba(252,250,247,.84);box-shadow:0 18px 42px rgba(40,32,24,.16);backdrop-filter:blur(22px) saturate(165%);-webkit-backdrop-filter:blur(22px) saturate(165%);transform-origin:top right}
+  .languageMenu[hidden]{display:none!important}
+  .languageMenu button{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:35px;padding:0 10px;border:0;border-radius:8px;background:transparent;color:#433a31;font-size:11px;text-align:left}
+  .languageMenu button:hover,.languageMenu button:active{background:rgba(237,222,198,.55)}
+  .languageMenu button.active{background:linear-gradient(180deg,rgba(246,231,204,.94),rgba(235,210,169,.92));color:#553b20;font-weight:760}
+  .languageMenu button span:last-child{color:#9a8063;font-size:9px}
+  html[lang="en"] .dropBullets.xhsBullets b,html[lang="ko"] .dropBullets.xhsBullets b{white-space:normal!important}
+  html[lang="en"] .stableToolButton,html[lang="ko"] .stableToolButton{font-size:9.5px!important}
+  html[lang="ko"] body{font-family:-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Noto Sans KR","Malgun Gothic",sans-serif!important}
+  html[lang="zh-Hant"] body{font-family:-apple-system,BlinkMacSystemFont,"PingFang TC","Noto Sans TC","Microsoft JhengHei",sans-serif!important}
+  html[lang="zh-CN"] .airdropStage::after{content:"← 左右滑动切换 →"!important}
+  html[lang="zh-Hant"] .airdropStage::after{content:"← 左右滑動切換 →"!important}
+  html[lang="en"] .airdropStage::after{content:"← Swipe to switch →"!important}
+  html[lang="ko"] .airdropStage::after{content:"← 좌우로 밀어 전환 →"!important}
+  html[lang="zh-CN"] .stableQuickChip.sending::after{content:" · 发送中"!important}
+  html[lang="zh-Hant"] .stableQuickChip.sending::after{content:" · 傳送中"!important}
+  html[lang="en"] .stableQuickChip.sending::after{content:" · Sending"!important}
+  html[lang="ko"] .stableQuickChip.sending::after{content:" · 전송 중"!important}
+  @media(max-width:720px){.iosChatHead{grid-template-columns:34px 40px minmax(0,1fr) 31px 34px!important;gap:6px!important}.languageButton{width:30px!important;height:30px!important;border-radius:9px!important;font-size:9px!important}.languageMenu{top:52px;right:8px;min-width:142px}.chatIdentity{min-width:0}.chatIdentity strong,.chatIdentity small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
+</style>
 
 </head>
 <body>
@@ -2700,28 +2882,36 @@
         activeCard:"primary"
       };
 
-      const animateStageSwitch=name=>{
-        const active=name==='primary'?primaryCard:secondaryCard;
-        const passive=name==='primary'?secondaryCard:primaryCard;
-        if(active&&active.animate){
-          active.animate([
-            {opacity:.9,transform:'translateY(6px) scale(.985)'},
-            {opacity:1,transform:getComputedStyle(active).transform}
-          ],{duration:240,easing:'cubic-bezier(.2,.75,.2,1)'});
-        }
-        if(passive&&passive.animate){
-          passive.animate([
-            {opacity:1,filter:'none'},
-            {opacity:.96,filter:'saturate(.96)'}
-          ],{duration:200,easing:'ease-out'});
-        }
-      };
-      const showCard=name=>{
-        state.activeCard=name;
+      const reducedMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const motionCards=[primaryCard,secondaryCard];
+      const liveStyle=card=>({transform:getComputedStyle(card).transform,opacity:getComputedStyle(card).opacity});
+      const cancelCardAnimations=()=>motionCards.forEach(card=>{if(card.getAnimations)card.getAnimations().forEach(animation=>animation.cancel())});
+      const clearCardInline=()=>motionCards.forEach(card=>{card.style.transform='';card.style.opacity='';card.style.willChange=''});
+      const animateStageSwitch=(name,velocity=0)=>{
+        const current=motionCards.map(liveStyle);
+        cancelCardAnimations();
+        clearCardInline();
         stage.classList.toggle("showSecondary",name==="secondary");
+        const target=motionCards.map(liveStyle);
+        if(reducedMotion){clearCardInline();return;}
+        const speed=Math.min(Math.abs(velocity),1600);
+        const duration=Math.max(180,Math.min(340,300-speed*.06));
+        motionCards.forEach((card,index)=>{
+          card.style.transform=current[index].transform;
+          card.style.opacity=current[index].opacity;
+          card.style.willChange='transform,opacity';
+          const animation=card.animate([
+            {transform:current[index].transform,opacity:current[index].opacity},
+            {transform:target[index].transform,opacity:target[index].opacity}
+          ],{duration,easing:'cubic-bezier(.22,.8,.2,1)',fill:'forwards'});
+          animation.onfinish=()=>{card.style.transform='';card.style.opacity='';card.style.willChange='';animation.cancel()};
+        });
+      };
+      const showCard=(name,velocity=0)=>{
+        state.activeCard=name;
         Object.entries(switchButtons).forEach(([key,btn])=>btn.classList.toggle("active",key===name));
         Object.entries(stageArrows).forEach(([key,btn])=>{if(btn){btn.classList.toggle("active",key===name);btn.setAttribute('aria-pressed',key===name?'true':'false')}});
-        animateStageSwitch(name);
+        animateStageSwitch(name,velocity);
       };
 
       const syncSwitcher=()=>{
@@ -2768,43 +2958,80 @@ ${b.youtubeUrl}`;
         }else window.prompt("复制下面的推荐：",copyText);
       };
 
-      let swipeStart=null;
+      let gesture=null;
       let blockClickUntil=0;
-      const beginSwipe=(x,y)=>{swipeStart={x,y,lastX:x,lastY:y,time:Date.now()};stage.classList.add("isSwiping")};
-      const moveSwipe=(x,y)=>{if(!swipeStart)return;swipeStart.lastX=x;swipeStart.lastY=y;};
-      const finishSwipe=(x,y)=>{
-        if(!swipeStart)return;
-        const endX=(typeof x==='number')?x:swipeStart.lastX;
-        const endY=(typeof y==='number')?y:swipeStart.lastY;
-        const dx=endX-swipeStart.x,dy=endY-swipeStart.y,dt=Date.now()-swipeStart.time;
-        swipeStart=null;stage.classList.remove("isSwiping");
-        if(Math.abs(dx)>=14&&Math.abs(dx)>Math.abs(dy)*0.9){
-          blockClickUntil=Date.now()+320;
-          showCard(dx<0?"secondary":"primary");
-          stage.classList.add("swipeConfirmed");
-          setTimeout(()=>stage.classList.remove("swipeConfirmed"),220);
-          return;
-        }
-        if(dt<190 && Math.abs(dx)>=9 && Math.abs(dx)>Math.abs(dy)*0.8){
-          blockClickUntil=Date.now()+320;
-          showCard(dx<0?"secondary":"primary");
+      const clamp=(value,min,max)=>Math.max(min,Math.min(max,value));
+      const rubberband=(overshoot,dimension,constant=.55)=>(overshoot*dimension*constant)/(dimension+constant*Math.abs(overshoot));
+      const matrixX=transform=>{
+        if(!transform||transform==='none')return 0;
+        try{return new DOMMatrixReadOnly(transform).m41}catch(error){
+          const match=transform.match(/matrix\([^,]+,[^,]+,[^,]+,[^,]+,\s*([^,]+)/);
+          return match?Number(match[1]):0;
         }
       };
-      const bindSwipeSurface=surface=>{
-        if(!surface)return;
-        surface.addEventListener("pointerdown",event=>{
-          if(event.pointerType==="mouse"&&event.button!==0)return;
-          beginSwipe(event.clientX,event.clientY);
-        });
-        surface.addEventListener("pointermove",event=>moveSwipe(event.clientX,event.clientY));
-        surface.addEventListener("pointerup",event=>finishSwipe(event.clientX,event.clientY));
-        surface.addEventListener("pointercancel",()=>{swipeStart=null;stage.classList.remove("isSwiping")});
-        surface.addEventListener("touchstart",event=>{const t=event.changedTouches&&event.changedTouches[0];if(t)beginSwipe(t.clientX,t.clientY)},{passive:true});
-        surface.addEventListener("touchmove",event=>{const t=event.changedTouches&&event.changedTouches[0];if(t)moveSwipe(t.clientX,t.clientY)},{passive:true});
-        surface.addEventListener("touchend",event=>{const t=event.changedTouches&&event.changedTouches[0];if(t)finishSwipe(t.clientX,t.clientY);else finishSwipe()},{passive:true});
-        surface.addEventListener("touchcancel",()=>{swipeStart=null;stage.classList.remove("isSwiping")},{passive:true});
+      const visualProgress=()=>clamp(-matrixX(getComputedStyle(primaryCard).transform)/8,0,1);
+      const renderGestureProgress=progress=>{
+        const p=clamp(progress,-.18,1.18);
+        primaryCard.style.transform=`translate3d(${-8*p}px,${12*p}px,0) rotate(${-1.6*p}deg) scale(${1-.04*p})`;
+        secondaryCard.style.transform=`translate3d(${14*(1-p)}px,${12*(1-p)}px,0) rotate(${1.6*(1-p)}deg) scale(${.96+.04*p})`;
+        primaryCard.style.opacity=String(clamp(1-.08*p,.88,1));
+        secondaryCard.style.opacity=String(clamp(.92+.08*p,.88,1));
       };
-      [stageShell,stage,primaryCard,secondaryCard].forEach(bindSwipeSurface);
+      const pointerHistoryPush=(x,time)=>{
+        if(!gesture)return;
+        gesture.history.push({x,time});
+        gesture.history=gesture.history.filter(item=>time-item.time<=110).slice(-6);
+      };
+      const releaseVelocity=()=>{
+        if(!gesture||gesture.history.length<2)return 0;
+        const first=gesture.history[0],last=gesture.history[gesture.history.length-1];
+        return (last.x-first.x)/Math.max((last.time-first.time)/1000,.016);
+      };
+      const projectedDistance=(velocity,deceleration=.99)=>(velocity/1000)*deceleration/(1-deceleration);
+      stageShell.addEventListener('pointerdown',event=>{
+        if(event.pointerType==='mouse'&&event.button!==0)return;
+        if(event.target.closest('.stageArrow'))return;
+        const current=motionCards.map(liveStyle);
+        cancelCardAnimations();
+        motionCards.forEach((card,index)=>{card.style.transform=current[index].transform;card.style.opacity=current[index].opacity;card.style.willChange='transform,opacity'});
+        gesture={id:event.pointerId,startX:event.clientX,startY:event.clientY,baseProgress:visualProgress(),progress:visualProgress(),intent:null,history:[{x:event.clientX,time:event.timeStamp}]};
+        stage.classList.add('isSwiping');
+        try{stageShell.setPointerCapture(event.pointerId)}catch(error){}
+      });
+      stageShell.addEventListener('pointermove',event=>{
+        if(!gesture||gesture.id!==event.pointerId)return;
+        const dx=event.clientX-gesture.startX,dy=event.clientY-gesture.startY;
+        pointerHistoryPush(event.clientX,event.timeStamp);
+        if(!gesture.intent&&Math.hypot(dx,dy)>=8)gesture.intent=Math.abs(dx)>Math.abs(dy)?'horizontal':'vertical';
+        if(gesture.intent!=='horizontal')return;
+        event.preventDefault();
+        const width=Math.max(stage.clientWidth,1);
+        let raw=gesture.baseProgress-dx/width;
+        if(raw<0)raw=-rubberband(-raw*width,width)/width;
+        if(raw>1)raw=1+rubberband((raw-1)*width,width)/width;
+        gesture.progress=raw;
+        renderGestureProgress(raw);
+      },{passive:false});
+      const endGesture=event=>{
+        if(!gesture||gesture.id!==event.pointerId)return;
+        const velocity=releaseVelocity();
+        const width=Math.max(stage.clientWidth,1);
+        const projected=gesture.progress-projectedDistance(velocity,.99)/width;
+        const moved=Math.abs(event.clientX-gesture.startX);
+        const target=projected>.5?'secondary':'primary';
+        if(moved>8)blockClickUntil=Date.now()+360;
+        stage.classList.remove('isSwiping');
+        showCard(target,velocity);
+        gesture=null;
+        try{stageShell.releasePointerCapture(event.pointerId)}catch(error){}
+      };
+      stageShell.addEventListener('pointerup',endGesture);
+      stageShell.addEventListener('pointercancel',event=>{
+        if(!gesture||gesture.id!==event.pointerId)return;
+        stage.classList.remove('isSwiping');
+        showCard(state.activeCard,0);
+        gesture=null;
+      });
 
       const declineInPlace=which=>{
         const declinedCard=which==='primary'?primaryCard:secondaryCard;
@@ -3738,6 +3965,290 @@ ${b.youtubeUrl}`;
       inputButton.addEventListener('click', activateInputMode, true);
     })();
   </script>
+
+
+<script id="v43-language-script">
+(function(){
+  const UI={"zh-CN": {"langButton": "中", "language": "语言", "online": "在线", "hello": "今天想聊什么？", "input": "输入", "auto": "Hey Auto", "taste": "推荐口味", "autoHint": "点一下，直接发送", "tasteTitle": "推荐口味", "tasteHint": "选择偏好，马上影响下一次推荐。", "funny": "好笑系数", "comfort": "安慰系数", "reflection": "思考系数", "reset": "重置", "apply": "按这组口味推荐", "placeholder": "输入你的心情、问题或想看的方向…", "send": "发送", "noLimit": "不限", "good": "🎧 好听", "fun": "🤣 好玩", "contentWarning": "内容提示：", "scoreFunny": "好笑系数", "scoreComfort": "安慰系数", "scoreReflection": "思考系数", "shareOne": "Hey Tablo 想要分享 1 集视频", "shareWith": "Hey Tablo 想与你分享", "swipe": "左右滑动或点箭头切换", "decline": "Decline", "accept": "Accept", "another": "↻ 换一组", "copy": "⧉ 复制", "copied": "已复制", "previous": "查看上一张推荐", "next": "查看下一张推荐", "mainRec": "主推荐", "altRec": "另一条推荐", "librarySubtitle": "根据 Emotional Curation Database 整理的 29 集节目", "done": "完成", "librarySearch": "搜索标题、主题或你需要的陪伴…", "all": "全部", "episodes": "集", "emptyLibrary": "没有找到对应节目", "emptyLibraryHint": "换一个标题、主题或情绪关键词试试。", "mobileOpen": "请用 Safari 或 Chrome 打开", "mobileNotice": "微信、Slack、邮件和“文件预览”可能不会执行页面交互。", "gotIt": "知道了", "localNotice": "所有推荐都在本地完成；点击 Accept 或视频封面时才会打开 YouTube。", "debug": "查看推荐依据（调试用）", "notSent": "尚未发送消息", "notGenerated": "尚未生成推荐", "history": "历史问题导航", "clarify": "你今晚更需要：被理解、有人陪、笑一下，还是理清下一步？", "swipeCss": "← 左右滑动切换 →", "sending": " · 发送中", "copyPrompt": "复制下面的推荐：", "tasteMessage": "按我选择的好笑系数、安慰系数和思考系数推荐一集。"}, "zh-Hant": {"langButton": "繁", "language": "語言", "online": "在線", "hello": "今天想聊什麼？", "input": "輸入", "auto": "Hey Auto", "taste": "推薦口味", "autoHint": "點一下，直接送出", "tasteTitle": "推薦口味", "tasteHint": "選擇偏好，馬上影響下一次推薦。", "funny": "好笑係數", "comfort": "安慰係數", "reflection": "思考係數", "reset": "重設", "apply": "按這組口味推薦", "placeholder": "輸入你的心情、問題或想看的方向…", "send": "送出", "noLimit": "不限", "good": "🎧 好聽", "fun": "🤣 好玩", "contentWarning": "內容提示：", "scoreFunny": "好笑係數", "scoreComfort": "安慰係數", "scoreReflection": "思考係數", "shareOne": "Hey Tablo 想要分享 1 集影片", "shareWith": "Hey Tablo 想與你分享", "swipe": "左右滑動或點箭頭切換", "decline": "略過", "accept": "收下", "another": "↻ 換一組", "copy": "⧉ 複製", "copied": "已複製", "previous": "查看上一張推薦", "next": "查看下一張推薦", "mainRec": "主推薦", "altRec": "另一個推薦", "librarySubtitle": "依據 Emotional Curation Database 整理的 29 集節目", "done": "完成", "librarySearch": "搜尋標題、主題或你需要的陪伴…", "all": "全部", "episodes": "集", "emptyLibrary": "沒有找到對應節目", "emptyLibraryHint": "換一個標題、主題或情緒關鍵字試試。", "mobileOpen": "請使用 Safari 或 Chrome 開啟", "mobileNotice": "微信、Slack、郵件和「檔案預覽」可能無法執行頁面互動。", "gotIt": "知道了", "localNotice": "所有推薦都在本機完成；點擊 Accept 或影片封面時才會開啟 YouTube。", "debug": "查看推薦依據（除錯用）", "notSent": "尚未送出訊息", "notGenerated": "尚未產生推薦", "history": "歷史問題導覽", "clarify": "你今晚更需要：被理解、有人陪、笑一下，還是理清下一步？", "swipeCss": "← 左右滑動切換 →", "sending": " · 傳送中", "copyPrompt": "複製以下推薦：", "tasteMessage": "按我選擇的好笑係數、安慰係數和思考係數推薦一集。"}, "en": {"langButton": "EN", "language": "Language", "online": "Online", "hello": "What would you like to talk about today?", "input": "Type", "auto": "Hey Auto", "taste": "Taste", "autoHint": "Tap once to send", "tasteTitle": "Recommendation taste", "tasteHint": "Set the mood for your next recommendation.", "funny": "Funny", "comfort": "Comfort", "reflection": "Thoughtful", "reset": "Reset", "apply": "Recommend with these settings", "placeholder": "Share a mood, a question, or what you want to watch…", "send": "Send", "noLimit": "Any", "good": "🎧 Good to hear", "fun": "🤣 Fun to watch", "contentWarning": "Content note: ", "scoreFunny": "Funny", "scoreComfort": "Comfort", "scoreReflection": "Thoughtful", "shareOne": "Hey Tablo wants to share one episode", "shareWith": "Hey Tablo wants to share", "swipe": "Swipe or use the arrows to switch", "decline": "Decline", "accept": "Accept", "another": "↻ New pair", "copy": "⧉ Copy", "copied": "Copied", "previous": "View previous recommendation", "next": "View next recommendation", "mainRec": "Main recommendation", "altRec": "Alternative recommendation", "librarySubtitle": "29 episodes curated with the Emotional Curation Database", "done": "Done", "librarySearch": "Search titles, topics, or the kind of company you need…", "all": "All", "episodes": "episodes", "emptyLibrary": "No matching episode found", "emptyLibraryHint": "Try another title, topic, or mood keyword.", "mobileOpen": "Open in Safari or Chrome", "mobileNotice": "In-app previews in messaging or email apps may block page interactions.", "gotIt": "Got it", "localNotice": "Recommendations run locally. YouTube opens only when you tap Accept or a video cover.", "debug": "View recommendation logic (debug)", "notSent": "No message sent yet", "notGenerated": "No recommendation generated yet", "history": "Question history", "clarify": "What would help most tonight: feeling understood, having company, laughing, or finding a clearer next step?", "swipeCss": "← Swipe to switch →", "sending": " · Sending", "copyPrompt": "Copy these recommendations:", "tasteMessage": "Recommend an episode using my selected funny, comfort, and thoughtful settings."}, "ko": {"langButton": "한", "language": "언어", "online": "온라인", "hello": "오늘은 어떤 이야기를 나누고 싶나요?", "input": "입력", "auto": "Hey Auto", "taste": "취향", "autoHint": "한 번 누르면 바로 전송돼요", "tasteTitle": "추천 취향", "tasteHint": "다음 추천의 분위기를 골라 보세요.", "funny": "웃음", "comfort": "위로", "reflection": "생각", "reset": "초기화", "apply": "이 취향으로 추천받기", "placeholder": "지금 기분, 고민, 보고 싶은 방향을 적어 주세요…", "send": "전송", "noLimit": "상관없음", "good": "🎧 듣기 좋은 점", "fun": "🤣 재미있는 점", "contentWarning": "콘텐츠 안내: ", "scoreFunny": "웃음 지수", "scoreComfort": "위로 지수", "scoreReflection": "생각 지수", "shareOne": "Hey Tablo가 에피소드 1편을 공유하려고 해요", "shareWith": "Hey Tablo가 추천을 공유해요", "swipe": "좌우로 밀거나 화살표를 눌러 전환하세요", "decline": "다른 편", "accept": "이 편 보기", "another": "↻ 새 조합", "copy": "⧉ 복사", "copied": "복사됨", "previous": "이전 추천 보기", "next": "다음 추천 보기", "mainRec": "메인 추천", "altRec": "다른 방향의 추천", "librarySubtitle": "Emotional Curation Database로 정리한 29개 에피소드", "done": "완료", "librarySearch": "제목, 주제, 필요한 위로를 검색해 보세요…", "all": "전체", "episodes": "편", "emptyLibrary": "해당하는 에피소드를 찾지 못했어요", "emptyLibraryHint": "다른 제목, 주제, 감정 키워드로 검색해 보세요.", "mobileOpen": "Safari 또는 Chrome에서 열어 주세요", "mobileNotice": "메신저·메일 앱의 미리보기에서는 페이지 상호작용이 제한될 수 있어요.", "gotIt": "확인", "localNotice": "추천은 기기 안에서 처리됩니다. Accept 또는 영상 표지를 누를 때만 YouTube가 열립니다.", "debug": "추천 근거 보기 (디버그)", "notSent": "아직 메시지를 보내지 않았어요", "notGenerated": "아직 추천이 생성되지 않았어요", "history": "질문 기록", "clarify": "오늘 밤 가장 필요한 것은 무엇인가요? 이해받기, 누군가의 동행, 웃기, 아니면 다음 단계를 정리하기?", "swipeCss": "← 좌우로 밀어 전환 →", "sending": " · 전송 중", "copyPrompt": "아래 추천을 복사하세요:", "tasteMessage": "내가 고른 웃음, 위로, 생각 지수에 맞춰 한 편을 추천해 줘."}};
+  const EP_I18N={"en": {"1": {"theme": "Aging, nostalgia, and why time feels faster", "focus": "Tablo · Haru · Epik High memories", "summary": "From Haru growing up to Gangnam Style, iPhones, Born Hater and Harry Potter, Tablo uses nostalgia and jokes to unpack aging, information overload and the feeling that time keeps accelerating.", "warning": "", "why": "From Haru growing up to Gangnam Style, iPhones, Born Hater and Harry Potter, Tablo uses nostalgia and jokes to unpack aging, information overload and the feeling that time keeps accelerating."}, "2": {"theme": "Resilience, rebuilding from zero, and everyday choices", "focus": "Tablo's personal stories · Haru · childhood and rock bottom", "summary": "Tablo starts with his fears of speed, heights and water, then uses childhood paper routes, lost savings, sports failures and personal lows to show that resilience can mean doing the next necessary thing after loss.", "warning": "Mentions prolonged online harassment, family conflict and childhood hardship. The episode frames these as personal experience, not professional advice.", "why": "Tablo starts with his fears of speed, heights and water, then uses childhood paper routes, lost savings, sports failures and personal lows to show that resilience can mean doing the next necessary thing after loss."}, "3": {"theme": "Movie fatigue, creative risk, and the shared cinema experience", "focus": "Tablo · movie culture · Tukutz's Netflix jokes", "summary": "Starting from a 2026 slate packed with sequels and reboots, Tablo talks about streaming, box-office risk and why studios play safe—plus shared Netflix accounts, a Fruit Ninja movie pitch and his fear of horses.", "warning": "", "why": "Starting from a 2026 slate packed with sequels and reboots, Tablo talks about streaming, box-office risk and why studios play safe—plus shared Netflix accounts, a Fruit Ninja movie pitch and his fear of horses."}, "4": {"theme": "Loss, heartbreak, and the place of dark humor", "focus": "Tablo · family · friends · Tukutz", "summary": "The episode moves from awkward dinner stories and comedy clips into personal loss, asking whether it is okay to laugh while grieving and how friends use humor to stay beside one another.", "warning": "Discusses bereavement, funerals and personal loss. Not ideal when you only want something light.", "why": "The episode moves from awkward dinner stories and comedy clips into personal loss, asking whether it is okay to laugh while grieving and how friends use humor to stay beside one another."}, "5": {"theme": "Social irritation, cultural snobbery, and digital communication", "focus": "Tablo · Tukutz", "summary": "A concentrated rant about podcast overload, art snobbery, concert behavior, reply culture, digital detoxing and Tukutz-style message bombing.", "warning": "", "why": "A concentrated rant about podcast overload, art snobbery, concert behavior, reply culture, digital detoxing and Tukutz-style message bombing."}, "6": {"theme": "Long-term work, delayed recognition, and the value of the humanities", "focus": "Tablo · Love Love Love's resurgence · the humanities", "summary": "Using Love Love Love and Fan reaching a new generation nineteen years later, Tablo discusses when work gets noticed, why consistent output matters, and why effort does not guarantee an immediate reward—then defends humanities and creative skills.", "warning": "Touches on anxiety about majors, careers, delayed rewards and whether effort will be noticed.", "why": "Using Love Love Love and Fan reaching a new generation nineteen years later, Tablo discusses when work gets noticed, why consistent output matters, and why effort does not guarantee an immediate reward—then defends humanities and creative skills."}, "7": {"theme": "Personality labels, self-criticism, and the real self in relationships", "focus": "Tablo · Mithra · Tukutz · family and team dynamics", "summary": "While taking an Enneagram test over gummy candy, Tablo keeps asking whether to answer as his ideal, public or real self. The conversation opens into strict parenting, team conflict, affection, intimacy and how creators handle feedback.", "warning": "Mentions strict parenting, childhood physical punishment and intense self-criticism.", "why": "While taking an Enneagram test over gummy candy, Tablo keeps asking whether to answer as his ideal, public or real self. The conversation opens into strict parenting, team conflict, affection, intimacy and how creators handle feedback."}, "8": {"theme": "Absurd shower thoughts and tiny shared human problems", "focus": "Tablo · Reddit shower thoughts · an unlucky Apple story", "summary": "From zombie comment sections and dragon eggs to sleep, parents and time, Tablo turns ridiculous Reddit thoughts into internet observations and surprisingly relatable life stories.", "warning": "Includes zombie, body and bathroom jokes; the overall tone is light comedy.", "why": "From zombie comment sections and dragon eggs to sleep, parents and time, Tablo turns ridiculous Reddit thoughts into internet observations and surprisingly relatable life stories."}, "9": {"theme": "Dating red flags, relationship judgment, and self-respect", "focus": "Tablo · Reddit dating dilemmas", "summary": "Reddit dating problems lead into splitting the bill, apps, income gaps, exes, situationships and communication signals—with jokes and clear boundary advice.", "warning": "Includes dating, relationship boundaries and some adult-style internet discussion.", "why": "Reddit dating problems lead into splitting the bill, apps, income gaps, exes, situationships and communication signals—with jokes and clear boundary advice."}, "10": {"theme": "Awards predictions and movie-fan conversation", "focus": "Tablo · 2026 Oscar nominees", "summary": "Tablo predicts the 2026 Oscars category by category, connecting actors, directors, technical awards and personal movie opinions with high-stakes jokes.", "warning": "", "why": "Tablo predicts the 2026 Oscars category by category, connecting actors, directors, technical awards and personal movie opinions with high-stakes jokes."}, "11": {"theme": "Tiny daily annoyances that create huge irritation", "focus": "Tablo · Tukutz · everyday frustrations", "summary": "A fast slideshow of extremely specific annoyances—horses, AirPods, hotel beds, Wi-Fi passwords, concert behavior and, naturally, Tukutz.", "warning": "", "why": "A fast slideshow of extremely specific annoyances—horses, AirPods, hotel beds, Wi-Fi passwords, concert behavior and, naturally, Tukutz."}, "12": {"theme": "Korean everyday conveniences and cross-cultural design surprises", "focus": "Tablo · Tukutz · Mithra · everyday life in Korea", "summary": "From canceling elevator buttons and restaurant call bells to cutlery drawers, tabletop cookers and digital door locks, Tablo explains why these Korean designs feel so convenient and what each country could borrow from the other.", "warning": "", "why": "From canceling elevator buttons and restaurant call bells to cutlery drawers, tabletop cookers and digital door locks, Tablo explains why these Korean designs feel so convenient and what each country could borrow from the other."}, "13": {"theme": "Absurd online dilemmas and common-sense boundaries", "focus": "Tablo · Reddit AITA stories", "summary": "AirPods, airplane seats, lending money, family fights and stolen roommate food become a playful set of judgments about fairness, boundaries and basic common sense.", "warning": "Includes family, money and interpersonal conflict scenarios.", "why": "AirPods, airplane seats, lending money, family fights and stolen roommate food become a playful set of judgments about fairness, boundaries and basic common sense."}, "14": {"theme": "Age anxiety, adult friendship, impostor syndrome, and starting again", "focus": "Tablo · fan life questions", "summary": "Tablo answers fan questions about being 'too old' for fandom, making friends as an adult, starting over, humanities anxiety, impostor syndrome, overthinking and parenting.", "warning": "Touches on self-doubt, career anxiety and family topics, with an overall supportive tone.", "why": "Tablo answers fan questions about being 'too old' for fandom, making friends as an adult, starting over, humanities anxiety, impostor syndrome, overthinking and parenting."}, "15": {"theme": "Tukutz on life, taste, confidence, and member banter", "focus": "Tukutz in the spotlight · Tablo interviewing · Mithra stories", "summary": "Hey Tablo's first guest gives a full English interview about childhood, learning DJing, family, YouTube, movies, books, rappers, K-pop groups, favorite beats, things he wants to buy—and five things he dislikes about Tablo.", "warning": "", "why": "Hey Tablo's first guest gives a full English interview about childhood, learning DJing, family, YouTube, movies, books, rappers, K-pop groups, favorite beats, things he wants to buy—and five things he dislikes about Tablo."}, "16": {"theme": "K-pop collaboration stories and a proudly biased playlist", "focus": "Tablo · K-pop collaborators", "summary": "Tablo builds an unapologetically biased collaboration playlist and shares stories behind Born Hater and work with Stray Kids, SUGA, Hoshi, CL, Zico, RM, Taeyang and more.", "warning": "", "why": "Tablo builds an unapologetically biased collaboration playlist and shares stories behind Born Hater and work with Stray Kids, SUGA, Hoshi, CL, Zico, RM, Taeyang and more."}, "17": {"theme": "Impulse buying, digital attention, and the life we imagine through objects", "focus": "Tablo · family · technology and collecting", "summary": "A lost Apple Watch leads to pocket watches, dumb phones, Jellycat, anniversary gifts, futuristic appliances and hard-to-discard objects—then to how phones consume time and why things carry identity, memory and imagined lives.", "warning": "Discusses impulse spending and screen-time anxiety, but does not offer financial advice.", "why": "A lost Apple Watch leads to pocket watches, dumb phones, Jellycat, anniversary gifts, futuristic appliances and hard-to-discard objects—then to how phones consume time and why things carry identity, memory and imagined lives."}, "18": {"theme": "Ridiculous superpowers and a high-energy imagination game", "focus": "Tablo · Reddit absurdity", "summary": "Tablo ranks spectacularly inconvenient superpowers—flying, time travel, mind reading and teleporting to a hater—for a concentrated dose of absurd comedy.", "warning": "", "why": "Tablo ranks spectacularly inconvenient superpowers—flying, time travel, mind reading and teleporting to a hater—for a concentrated dose of absurd comedy."}, "19": {"theme": "Korean late-night snacks and food as company", "focus": "Tablo · Korean late-night food", "summary": "A World Cup bracket chooses Korea's best late-night snack, moving from fried chicken, pizza, jokbal and ramen to grilled intestines and convenience-store favorites.", "warning": "", "why": "A World Cup bracket chooses Korea's best late-night snack, moving from fried chicken, pizza, jokbal and ramen to grilled intestines and convenience-store favorites."}, "20": {"theme": "Toxic friendships, growing apart, and relationship boundaries", "focus": "Tablo · fan friendship stories · Epik High's long friendship", "summary": "Fan stories about hacked accounts, impersonation, blame after moving away, exploitation and family involvement lead to a discussion of how real friends make room for growth and reveal themselves in success and failure.", "warning": "Includes stories involving account intrusion, manipulation, family conflict, physical aggression and friendship breakups.", "why": "Fan stories about hacked accounts, impersonation, blame after moving away, exploitation and family involvement lead to a discussion of how real friends make room for growth and reveal themselves in success and failure."}, "21": {"theme": "Productivity myths, daily structure, and finding your own rhythm", "focus": "Tablo · Mithra · Tukutz · famous routines", "summary": "Celebrity, writer, idol and Epik High routines are compared with plenty of jokes about extreme discipline—and a more realistic conversation about structure, wording and sustainability.", "warning": "", "why": "Celebrity, writer, idol and Epik High routines are compared with plenty of jokes about extreme discipline—and a more realistic conversation about structure, wording and sustainability."}, "22": {"theme": "Performance confidence, soundtrack energy, and making room for every emotion", "focus": "Tablo · Haru · movie soundtrack playlist", "summary": "A high-energy soundtrack playlist for exams, interviews, performances and workouts—from The Godfather and Rocky to Skyfall, Disney and Queen—while arguing that strength can transform sadness and loneliness rather than erase them.", "warning": "Includes brief references to low mood and pressure; the core is an entertaining motivational playlist.", "why": "A high-energy soundtrack playlist for exams, interviews, performances and workouts—from The Godfather and Rocky to Skyfall, Disney and Queen—while arguing that strength can transform sadness and loneliness rather than erase them."}, "23": {"theme": "Epik High's origin story, first meetings, and correcting the record", "focus": "Tablo · Mithra · Tukutz · group history", "summary": "Tablo corrects Epik High's Wikipedia page line by line, opening up stories about first meeting Mithra and Tukutz, forming the group, dividing production roles and surviving the early years.", "warning": "", "why": "Tablo corrects Epik High's Wikipedia page line by line, opening up stories about first meeting Mithra and Tukutz, forming the group, dividing production roles and surviving the early years."}, "24": {"theme": "Movies as indirect answers for growth, heartbreak, and life choices", "focus": "Tablo · movie list · Haru · Mithra and Tukutz", "summary": "Using a Letterboxd list of movies to see before getting old, Tablo connects Spirited Away to imperfect environments and Eternal Sunshine to heartbreak, then moves through work, family, ambition, excellence, AI and showing up for important people.", "warning": "Discusses heartbreak, loss, family pressure and heavier movie plots; some recommendations may contain story details.", "why": "Using a Letterboxd list of movies to see before getting old, Tablo connects Spirited Away to imperfect environments and Eternal Sunshine to heartbreak, then moves through work, family, ambition, excellence, AI and showing up for important people."}, "25": {"theme": "Feeling lost about the future, career choices, family, and creativity", "focus": "Tablo · fan life questions", "summary": "A broad advice episode covering dreams and careers, parenting teenagers, learning English, difficult coworkers, engagement, age, marriage and protecting creativity from hustle culture.", "warning": "Includes career, family, parenting and marriage topics; advice is based on personal experience rather than professional guidance.", "why": "A broad advice episode covering dreams and careers, parenting teenagers, learning English, difficult coworkers, engagement, age, marriage and protecting creativity from hustle culture."}, "26": {"theme": "The risks, persistence, and hidden production stories behind Epik High hits", "focus": "Tablo · Mithra · Tukutz · Epik High classics", "summary": "Starting with Jensen Huang writing Love Love Love, Tablo tells unreleased stories behind ten songs that proved doubters wrong—from Fan's running dance and Peace Day's zero budget to title-track changes, team disagreements and career turns.", "warning": "Touches on early career failures, company disagreements and creative pressure, framed as an encouraging behind-the-scenes story.", "why": "Starting with Jensen Huang writing Love Love Love, Tablo tells unreleased stories behind ten songs that proved doubters wrong—from Fan's running dance and Peace Day's zero budget to title-track changes, team disagreements and career turns."}, "27": {"theme": "Fandom, cross-industry collaboration, and young creators growing into opportunities", "focus": "Chase Infiniti · Hongjoong · Mingi · Tablo", "summary": "Chase Infiniti joins ATEEZ's Hongjoong and Mingi to discuss their MV collaboration, long-term fandom, acting, auditions, trainee stories, anxiety and creative career growth.", "warning": "", "why": "Chase Infiniti joins ATEEZ's Hongjoong and Mingi to discuss their MV collaboration, long-term fandom, acting, auditions, trainee stories, anxiety and creative career growth."}, "28": {"theme": "K-pop ghost stories, studio urban legends, and playful scares", "focus": "Tablo · K-pop urban legends · Epik High stories", "summary": "Ghost stories from K-pop recordings and music videos—from Golden and BTS Wings to BIGBANG and Epik High—are told as suspenseful but joke-heavy entertainment.", "warning": "Includes ghost stories, sleep paralysis and suspense. Avoid if paranormal content makes you uncomfortable.", "why": "Ghost stories from K-pop recordings and music videos—from Golden and BTS Wings to BIGBANG and Epik High—are told as suspenseful but joke-heavy entertainment."}, "29": {"theme": "Everyday mini-crises almost everyone experiences but rarely says aloud", "focus": "Tablo · shared daily experiences · Tukutz cameo", "summary": "Funny shared struggles include hitting the funny bone, mishearing conversations, pre-date waiting mode, confusing technology, eating alone and forgetting why you entered a room.", "warning": "", "why": "Funny shared struggles include hitting the funny bone, mishearing conversations, pre-date waiting mode, confusing technology, eating alone and forgetting why you entered a room."}}, "ko": {"1": {"theme": "나이 듦, 향수, 빨라지는 시간 감각", "focus": "타블로 · 하루 · 에픽하이의 추억", "summary": "하루가 자라는 이야기부터 강남스타일, 아이폰, Born Hater, 해리 포터까지 이어지며, 향수와 유머로 나이 듦·정보 과부하·시간이 점점 빨라지는 느낌을 이야기한다.", "warning": "", "why": "하루가 자라는 이야기부터 강남스타일, 아이폰, Born Hater, 해리 포터까지 이어지며, 향수와 유머로 나이 듦·정보 과부하·시간이 점점 빨라지는 느낌을 이야기한다."}, "2": {"theme": "회복탄력성, 다시 시작하기, 매일의 선택", "focus": "타블로의 개인 경험 · 하루 · 어린 시절과 바닥의 순간", "summary": "속도·높이·물에 대한 두려움에서 출발해 신문 배달, 잃어버린 저축, 운동 실패와 인생의 저점을 돌아보며, 회복탄력성이란 잃은 뒤에도 다음 날 해야 할 일을 이어가는 힘일 수 있다고 말한다.", "warning": "장기간의 온라인 공격, 가족 갈등, 어린 시절의 어려움을 언급한다. 전문적인 조언이 아니라 개인 경험을 바탕으로 한 이야기다.", "why": "속도·높이·물에 대한 두려움에서 출발해 신문 배달, 잃어버린 저축, 운동 실패와 인생의 저점을 돌아보며, 회복탄력성이란 잃은 뒤에도 다음 날 해야 할 일을 이어가는 힘일 수 있다고 말한다."}, "3": {"theme": "영화 산업 피로, 창작의 위험, 극장의 공동 경험", "focus": "타블로 · 영화 문화 · 투컷의 넷플릭스 농담", "summary": "속편과 리부트가 가득한 2026년 영화 목록에서 시작해 스트리밍, 흥행 위험, 스튜디오가 안전한 선택을 하는 이유를 이야기한다. 넷플릭스 계정 공유, Fruit Ninja 영화 아이디어, 말 공포증도 곁들인다.", "warning": "", "why": "속편과 리부트가 가득한 2026년 영화 목록에서 시작해 스트리밍, 흥행 위험, 스튜디오가 안전한 선택을 하는 이유를 이야기한다. 넷플릭스 계정 공유, Fruit Ninja 영화 아이디어, 말 공포증도 곁들인다."}, "4": {"theme": "상실과 이별, 그리고 블랙코미디가 남기는 숨구멍", "focus": "타블로 · 가족 · 친구 · 투컷", "summary": "어색한 식사 자리와 코미디 장면에서 개인적인 상실 이야기로 넘어가, 슬픔 속에서 웃어도 되는지와 친구들이 유머로 서로를 어떻게 지지하는지 이야기한다.", "warning": "가까운 사람의 죽음, 장례식, 상실 경험을 다룬다. 가벼운 콘텐츠만 원하는 순간에는 맞지 않을 수 있다.", "why": "어색한 식사 자리와 코미디 장면에서 개인적인 상실 이야기로 넘어가, 슬픔 속에서 웃어도 되는지와 친구들이 유머로 서로를 어떻게 지지하는지 이야기한다."}, "5": {"theme": "사회적 짜증, 문화적 편견, 디지털 소통", "focus": "타블로 · 투컷", "summary": "팟캐스트 과잉, 예술 우월주의, 공연장 매너, 답글 문화, 디지털 디톡스, 그리고 투컷식 메시지 폭격을 한 번에 쏟아내는 의견 강한 토크.", "warning": "", "why": "팟캐스트 과잉, 예술 우월주의, 공연장 매너, 답글 문화, 디지털 디톡스, 그리고 투컷식 메시지 폭격을 한 번에 쏟아내는 의견 강한 토크."}, "6": {"theme": "장기적인 창작, 늦게 오는 인정, 인문학의 가치", "focus": "타블로 · Love Love Love 역주행 · 인문학", "summary": "Love Love Love와 Fan이 19년 뒤 새로운 세대에게 다시 발견된 이야기에서 출발해, 작품이 언제 보이는지와 꾸준히 만드는 의미를 말한다. 후반에는 전공 후회 순위를 통해 인문학·저널리즘·창의적 능력을 변호한다.", "warning": "전공 선택, 직업적 보상, 노력의 인정 여부에 대한 불안을 다룬다.", "why": "Love Love Love와 Fan이 19년 뒤 새로운 세대에게 다시 발견된 이야기에서 출발해, 작품이 언제 보이는지와 꾸준히 만드는 의미를 말한다. 후반에는 전공 후회 순위를 통해 인문학·저널리즘·창의적 능력을 변호한다."}, "7": {"theme": "성격 유형, 자기비판, 관계 속의 진짜 나", "focus": "타블로 · 미쓰라 · 투컷 · 가족과 팀 관계", "summary": "젤리를 먹으며 에니어그램을 하다가 이상적인 나, 겉으로 보이는 나, 진짜 나 중 누구로 답해야 하는지 계속 멈춘다. 엄격한 양육, 팀 갈등, 애정 표현, 친밀감, 창작자의 피드백 태도까지 이어진다.", "warning": "엄격한 가정교육, 어린 시절의 체벌, 강한 자기비판을 언급한다.", "why": "젤리를 먹으며 에니어그램을 하다가 이상적인 나, 겉으로 보이는 나, 진짜 나 중 누구로 답해야 하는지 계속 멈춘다. 엄격한 양육, 팀 갈등, 애정 표현, 친밀감, 창작자의 피드백 태도까지 이어진다."}, "8": {"theme": "황당한 상상과 모두가 겪는 작은 인간 문제", "focus": "타블로 · Reddit 샤워 생각 · Apple 불운담", "summary": "좀비 사태의 댓글창, 드래곤 알, 신체 설계, 세상에서 가장 운 나쁜 사람부터 수면·부모·시간까지, 의미 없어 보이는 생각을 인터넷 관찰과 생활 이야기로 밀어붙인다.", "warning": "좀비, 신체, 화장실 관련 농담이 포함되지만 전체 분위기는 가벼운 코미디다.", "why": "좀비 사태의 댓글창, 드래곤 알, 신체 설계, 세상에서 가장 운 나쁜 사람부터 수면·부모·시간까지, 의미 없어 보이는 생각을 인터넷 관찰과 생활 이야기로 밀어붙인다."}, "9": {"theme": "데이트 위험 신호, 관계 판단, 자기 존중", "focus": "타블로 · Reddit 연애 고민", "summary": "더치페이, 데이팅 앱, 소득 차이, 전 연인, situationship, 소통 신호를 Reddit 고민으로 살펴보며 웃음과 분명한 경계 조언을 함께 준다.", "warning": "데이트, 관계의 경계, 일부 성인식 인터넷 토론이 포함된다.", "why": "더치페이, 데이팅 앱, 소득 차이, 전 연인, situationship, 소통 신호를 Reddit 고민으로 살펴보며 웃음과 분명한 경계 조언을 함께 준다."}, "10": {"theme": "영화상 예측과 영화 팬 수다", "focus": "타블로 · 2026 오스카 후보", "summary": "2026 오스카를 부문별로 예측하며 배우, 감독, 기술상과 개인적인 영화 취향을 과감한 농담으로 연결한다.", "warning": "", "why": "2026 오스카를 부문별로 예측하며 배우, 감독, 기술상과 개인적인 영화 취향을 과감한 농담으로 연결한다."}, "11": {"theme": "사소하지만 크게 짜증 나는 일상", "focus": "타블로 · 투컷 · 생활 속 짜증", "summary": "말, AirPods, 호텔 침대, Wi‑Fi 비밀번호, 공연장 행동, 그리고 투컷까지—아주 구체적인 짜증을 빠른 슬라이드쇼로 쏟아낸다.", "warning": "", "why": "말, AirPods, 호텔 침대, Wi‑Fi 비밀번호, 공연장 행동, 그리고 투컷까지—아주 구체적인 짜증을 빠른 슬라이드쇼로 쏟아낸다."}, "12": {"theme": "한국의 일상 편의와 문화 차이에서 오는 작은 놀라움", "focus": "타블로 · 투컷 · 미쓰라 · 한국 생활 문화", "summary": "엘리베이터 버튼 취소, 식당 호출벨, 수저 서랍, 테이블 인덕션, 디지털 도어록까지 한국의 생활 설계가 왜 편리한지 설명하고, 미국과 한국이 서로에게서 가져오면 좋을 물건도 이야기한다.", "warning": "", "why": "엘리베이터 버튼 취소, 식당 호출벨, 수저 서랍, 테이블 인덕션, 디지털 도어록까지 한국의 생활 설계가 왜 편리한지 설명하고, 미국과 한국이 서로에게서 가져오면 좋을 물건도 이야기한다."}, "13": {"theme": "황당한 온라인 딜레마와 상식적인 경계", "focus": "타블로 · Reddit AITA 사연", "summary": "AirPod, 비행기 좌석, 돈 빌리기, 가족 갈등, 룸메이트 음식 문제를 통해 공정함·경계·상식을 유쾌하게 판정한다.", "warning": "가족, 돈, 인간관계 갈등 사례가 포함된다.", "why": "AirPod, 비행기 좌석, 돈 빌리기, 가족 갈등, 룸메이트 음식 문제를 통해 공정함·경계·상식을 유쾌하게 판정한다."}, "14": {"theme": "나이 불안, 성인 친구 만들기, 가면 증후군, 다시 시작하기", "focus": "타블로 · 팬들의 인생 질문", "summary": "몇 살까지 팬이어도 되는지, 성인이 되어 친구를 만드는 법, 다시 시작하기에 늦었는지, 인문학 불안, 가면 증후군, 과도한 생각과 육아 질문에 답한다.", "warning": "자기 의심, 직업 불안, 가족 문제를 다루지만 전체적으로 지지적인 톤이다.", "why": "몇 살까지 팬이어도 되는지, 성인이 되어 친구를 만드는 법, 다시 시작하기에 늦었는지, 인문학 불안, 가면 증후군, 과도한 생각과 육아 질문에 답한다."}, "15": {"theme": "투컷의 인생, 취향, 자신감, 멤버 디스", "focus": "투컷 중심 · 타블로 인터뷰 · 미쓰라 이야기", "summary": "첫 게스트 투컷이 영어로 어린 시절, DJ를 배운 과정, 가족, 유튜브, 영화·책·래퍼·K-pop 그룹, 대표 비트, 사고 싶은 것, 그리고 타블로가 싫은 다섯 가지를 말한다.", "warning": "", "why": "첫 게스트 투컷이 영어로 어린 시절, DJ를 배운 과정, 가족, 유튜브, 영화·책·래퍼·K-pop 그룹, 대표 비트, 사고 싶은 것, 그리고 타블로가 싫은 다섯 가지를 말한다."}, "16": {"theme": "K-pop 협업 비하인드와 지극히 편파적인 플레이리스트", "focus": "타블로 · 다양한 K-pop 협업 아티스트", "summary": "Born Hater부터 Stray Kids, SUGA, Hoshi, CL, Zico, RM, Taeyang까지, 타블로가 편파적인 협업 플레이리스트를 만들며 비하인드 이야기를 들려준다.", "warning": "", "why": "Born Hater부터 Stray Kids, SUGA, Hoshi, CL, Zico, RM, Taeyang까지, 타블로가 편파적인 협업 플레이리스트를 만들며 비하인드 이야기를 들려준다."}, "17": {"theme": "충동구매, 디지털 주의력, 물건에 투영한 이상적인 삶", "focus": "타블로 · 가족 · 기술과 수집", "summary": "잃어버린 Apple Watch에서 회중시계, dumb phone, Jellycat, 기념일 선물, 미래형 가전과 버리기 힘든 물건으로 이어진다. 결국 휴대폰이 시간을 삼키는 방식과 물건이 정체성·기억·다른 삶의 상상을 담는 이유를 이야기한다.", "warning": "충동구매와 스크린 타임 불안을 다루며, 재정 조언을 제공하지는 않는다.", "why": "잃어버린 Apple Watch에서 회중시계, dumb phone, Jellycat, 기념일 선물, 미래형 가전과 버리기 힘든 물건으로 이어진다. 결국 휴대폰이 시간을 삼키는 방식과 물건이 정체성·기억·다른 삶의 상상을 담는 이유를 이야기한다."}, "18": {"theme": "황당한 초능력과 고에너지 상상 게임", "focus": "타블로 · Reddit 상상", "summary": "날기, 시간 여행, 독심술, 악플러 곁으로 순간이동하기 같은 쓸모없는 초능력을 등급별로 평가하는 순도 높은 황당 코미디.", "warning": "", "why": "날기, 시간 여행, 독심술, 악플러 곁으로 순간이동하기 같은 쓸모없는 초능력을 등급별로 평가하는 순도 높은 황당 코미디."}, "19": {"theme": "한국 야식 문화와 음식이 주는 동행감", "focus": "타블로 · 한국 야식", "summary": "치킨, 피자, 족발, 라면, 곱창과 과자까지 월드컵 토너먼트로 최고의 한국 야식을 뽑으며 음식 기억을 나눈다.", "warning": "", "why": "치킨, 피자, 족발, 라면, 곱창과 과자까지 월드컵 토너먼트로 최고의 한국 야식을 뽑으며 음식 기억을 나눈다."}, "20": {"theme": "유해한 우정, 성장의 변화, 관계의 경계", "focus": "타블로 · 팬 우정 사연 · 에픽하이의 오랜 우정", "summary": "계정 해킹, 사칭, 이사와 성장에 대한 비난, 이용당함, 가족 개입 같은 배신 경험을 통해 진짜 친구는 서로의 성장을 받아들이며 성공과 실패에서 관계의 질이 드러난다고 말한다.", "warning": "계정 침입, 조종, 가족 갈등, 신체적 공격, 관계 단절이 포함된 사연을 다룬다.", "why": "계정 해킹, 사칭, 이사와 성장에 대한 비난, 이용당함, 가족 개입 같은 배신 경험을 통해 진짜 친구는 서로의 성장을 받아들이며 성공과 실패에서 관계의 질이 드러난다고 말한다."}, "21": {"theme": "생산성 신화, 일상의 구조, 나에게 맞는 리듬", "focus": "타블로 · 미쓰라 · 투컷 · 유명인의 루틴", "summary": "유명인, 작가, 아이돌, 에픽하이 멤버의 하루 루틴을 비교하며 극단적 자기관리를 놀리고, 지속 가능한 구조와 현실적인 리듬을 이야기한다.", "warning": "", "why": "유명인, 작가, 아이돌, 에픽하이 멤버의 하루 루틴을 비교하며 극단적 자기관리를 놀리고, 지속 가능한 구조와 현실적인 리듬을 이야기한다."}, "22": {"theme": "실전 자신감, 음악의 에너지, 여러 감정을 함께 데려가기", "focus": "타블로 · 하루 · 영화 음악 플레이리스트", "summary": "시험, 면접, 공연, 운동을 위한 고에너지 영화 음악 플레이리스트. 대부, Rocky, Skyfall, Disney, Queen 등을 통해 힘은 슬픔과 외로움을 지우는 것이 아니라 행동 에너지로 바꾸는 것이라고 말한다.", "warning": "우울감과 압박에 대한 짧은 언급이 있으나 핵심은 재미있는 동기부여 플레이리스트다.", "why": "시험, 면접, 공연, 운동을 위한 고에너지 영화 음악 플레이리스트. 대부, Rocky, Skyfall, Disney, Queen 등을 통해 힘은 슬픔과 외로움을 지우는 것이 아니라 행동 에너지로 바꾸는 것이라고 말한다."}, "23": {"theme": "에픽하이 결성사, 첫 만남, 기록 바로잡기", "focus": "타블로 · 미쓰라 · 투컷 · 결성 역사", "summary": "Wikipedia의 에픽하이 정보를 하나씩 수정하며 미쓰라와 투컷을 처음 만난 순간, 팀 결성, 제작 역할, 초창기 생존기를 풀어낸다.", "warning": "", "why": "Wikipedia의 에픽하이 정보를 하나씩 수정하며 미쓰라와 투컷을 처음 만난 순간, 팀 결성, 제작 역할, 초창기 생존기를 풀어낸다."}, "24": {"theme": "성장, 이별, 인생 선택에 간접적으로 답하는 영화", "focus": "타블로 · 영화 리스트 · 하루 · 미쓰라와 투컷", "summary": "나이 들기 전에 볼 영화 목록을 따라 센과 치히로로 불완전한 환경에서의 몰입을, 이터널 선샤인으로 이별과 상실을 말한다. 일, 가족, 야망, 탁월함, AI, 중요한 사람을 위해 버티는 문제까지 이어진다.", "warning": "이별, 상실, 가족 압박, 무거운 영화 장면을 다루며 일부 추천에는 줄거리 정보가 포함될 수 있다.", "why": "나이 들기 전에 볼 영화 목록을 따라 센과 치히로로 불완전한 환경에서의 몰입을, 이터널 선샤인으로 이별과 상실을 말한다. 일, 가족, 야망, 탁월함, AI, 중요한 사람을 위해 버티는 문제까지 이어진다."}, "25": {"theme": "미래의 막막함, 직업 선택, 가족, 창의성", "focus": "타블로 · 팬들의 인생 질문", "summary": "꿈과 진로, 십대 자녀 양육, 영어 공부, 직장 동료, 약혼, 나이, 결혼, hustle culture 속 창의성을 폭넓게 다루는 인생 조언 편.", "warning": "직업, 가족, 육아, 결혼 문제를 다루며 조언은 전문 상담이 아닌 개인 경험에 기반한다.", "why": "꿈과 진로, 십대 자녀 양육, 영어 공부, 직장 동료, 약혼, 나이, 결혼, hustle culture 속 창의성을 폭넓게 다루는 인생 조언 편."}, "26": {"theme": "에픽하이 대표곡의 위험, 끈기, 숨은 제작 이야기", "focus": "타블로 · 미쓰라 · 투컷 · 에픽하이 대표곡", "summary": "Jensen Huang의 Love Love Love 메모에서 시작해 의심을 뒤집은 열 곡의 미공개 이야기를 들려준다. Fan의 달리기 춤, Peace Day의 무예산 제작, 타이틀곡 변경, 멤버 이견과 커리어 전환이 이어진다.", "warning": "초기 커리어 실패, 회사 내 의견 충돌, 창작 압박을 다루지만 전체적으로는 격려하는 비하인드 이야기다.", "why": "Jensen Huang의 Love Love Love 메모에서 시작해 의심을 뒤집은 열 곡의 미공개 이야기를 들려준다. Fan의 달리기 춤, Peace Day의 무예산 제작, 타이틀곡 변경, 멤버 이견과 커리어 전환이 이어진다."}, "27": {"theme": "팬 정체성, 크로스오버 협업, 젊은 창작자의 성장", "focus": "Chase Infiniti · 홍중 · 민기 · 타블로", "summary": "Chase Infiniti와 ATEEZ 홍중·민기가 협업 MV, 오랜 팬 경험, 연기, 오디션, 연습생 이야기, 불안과 창작 커리어의 성장을 이야기한다.", "warning": "", "why": "Chase Infiniti와 ATEEZ 홍중·민기가 협업 MV, 오랜 팬 경험, 연기, 오디션, 연습생 이야기, 불안과 창작 커리어의 성장을 이야기한다."}, "28": {"theme": "K-pop 귀신 이야기, 녹음실 도시전설, 유쾌한 공포", "focus": "타블로 · K-pop 도시전설 · 에픽하이 경험", "summary": "Golden, BTS Wings, BIGBANG, 에픽하이의 경험까지 K-pop 녹음과 MV의 귀신 이야기를 긴장감은 있지만 농담이 많은 방식으로 들려준다.", "warning": "귀신 이야기, 가위눌림, 서스펜스 묘사가 포함된다. 영적·초자연적 소재가 불편하다면 피하는 편이 좋다.", "why": "Golden, BTS Wings, BIGBANG, 에픽하이의 경험까지 K-pop 녹음과 MV의 귀신 이야기를 긴장감은 있지만 농담이 많은 방식으로 들려준다."}, "29": {"theme": "누구나 겪지만 잘 말하지 않는 일상의 작은 붕괴", "focus": "타블로 · 모두의 일상 경험 · 투컷 깜짝 등장", "summary": "팔꿈치 신경을 찧는 일, 대화를 잘못 듣는 순간, 데이트 전 대기 모드, 어려운 기술 조작, 혼밥, 방에 들어온 이유를 잊는 일 같은 공통의 작은 고충을 다룬다.", "warning": "", "why": "팔꿈치 신경을 찧는 일, 대화를 잘못 듣는 순간, 데이트 전 대기 모드, 어려운 기술 조작, 혼밥, 방에 들어온 이유를 잊는 일 같은 공통의 작은 고충을 다룬다."}}, "zh-Hant": {"1": {"theme": "年齡、懷舊與時間加速感", "focus": "Tablo｜Haru｜Epik High 回憶", "summary": "從新年和女兒長大聊到《江南 Style》、iPhone、Born Hater 與《哈利·波特》，用懷舊和幽默討論變老、信息過載以及時間為何越過越快。", "warning": "", "why": "今天推薦它，因為你需要的不是追趕時間，而是重新理解自己正在經歷的成長。"}, "2": {"theme": "韌性、歸零重建與日常選擇", "focus": "Tablo 個人經歷｜Haru｜童年與低谷", "summary": "Tablo 從自己對速度、高處和水的恐懼出發，區分“沒有恐懼”和心理韌性；再以童年送報、積蓄被拿走、運動挫敗和人生低谷等經歷，說明韌性常來自失去後仍然在第二天繼續做該做的事。", "warning": "涉及長期網絡攻擊、家庭衝突和童年挫折；節目明確說明內容來自個人經驗而非專業建議。", "why": "今天推薦這一集，因為你不需要馬上恢復原狀，只需要重新相信自己還能從下一件小事開始。"}, "3": {"theme": "電影工業疲勞、原創風險與影院共同體驗", "focus": "Tablo｜電影文化｜Tukutz Netflix 梗", "summary": "從 2026 年大片幾乎全是續集、重啓和既有 IP 開始，Tablo 討論流媒體訂閱、票房風險與電影公司為何趨向安全選擇；同時表達對電影院集體觀看體驗的熱愛，並穿插共享 Netflix 賬號、Fruit Ninja 電影腦洞和對馬的恐懼。", "warning": "", "why": "今天推薦它，因為你可能不是失去品味了，只是已經厭倦所有內容都像同一道菜。"}, "4": {"theme": "失去、心碎與黑色幽默的療癒作用", "focus": "Tablo｜家人｜朋友｜Tukutz", "summary": "從尷尬飯局和喜劇片段進入更私人的喪失經歷，討論人在悲傷和心碎中笑出來是否合適，以及朋友如何用幽默陪伴彼此。", "warning": "涉及親友離世、葬禮和失去經歷；不適合只想看輕鬆內容的時刻。", "why": "今天推薦它，不是為了讓你放下，而是讓你知道：悲傷里出現一點笑聲，也不代表你不在乎。"}, "5": {"theme": "社交煩躁、文化偏見與數字溝通", "focus": "Tablo｜Tukutz", "summary": "從播客泛濫和藝術鄙視鏈聊到演唱會行為、回復文化、數字戒斷和 Tukutz 式社交轟炸，是一集有觀點的集中吐槽。", "warning": "", "why": "今天推薦它，因為你可能不需要繼續禮貌地忍耐，而是需要有人先把那些煩人的事說清楚。"}, "6": {"theme": "長期主義、延遲回報與人文學科價值", "focus": "Tablo｜Love Love Love 逆行｜人文學科", "summary": "以《Love Love Love》和《Fan》在十九年後重新進入年輕世代為起點，Tablo 討論作品何時被看見、持續產出的意義，以及努力並不保證立即回報；後半段再進入“最令人後悔的專業”榜單，為人文學科、新聞和創意能力辯護。", "warning": "涉及專業選擇、職業回報和“努力是否會被看見”的焦慮。", "why": "今天推薦它，因為你需要的不是一句“堅持就會成功”，而是重新相信：有些回報只是比你預想得晚。"}, "7": {"theme": "人格標籤、自我批判與關係中的真實自我", "focus": "Tablo｜Mithra｜Tukutz｜家庭與團隊關係", "summary": "Tablo 邊吃軟糖邊做九型人格測試，卻不斷卡在“應該回答理想中的自己、表面的自己，還是真實的自己”；問題進一步引出嚴格父母帶來的自我批判、成員工作衝突、表達關心、親密關係困難和創作者對反饋的態度。", "warning": "涉及嚴格家庭教育、童年體罰和強烈自我批判。", "why": "今天推薦它，因為你可能不需要一個更準確的標籤，而是需要允許自己暫時沒有一個簡單答案。"}, "8": {"theme": "荒誕腦洞、互聯網行為與共同的人類小問題", "focus": "Tablo｜Reddit 腦洞｜Apple 倒霉故事", "summary": "Tablo 閱讀 Reddit Shower Thoughts，從僵屍危機中的社交媒體評論區、龍蛋是否難產、身體設計、世界上最倒霉的人，到睡眠、父母和時間等問題，一路把看似無意義的腦洞推演成互聯網觀察與生活故事。", "warning": "包含僵屍、身體與廁所類玩笑；整體為輕喜劇。", "why": "今天推薦它，因為你不一定需要答案；你可能只需要讓大腦暫時去別的地方玩一會兒。"}, "9": {"theme": "約會紅旗、關係判斷與自我尊重", "focus": "Tablo｜Reddit 約會投稿", "summary": "通過 Reddit 約會困境討論 AA、約會軟件、收入差異、前任、situationship 和溝通信號，兼具笑點與明確的邊界建議。", "warning": "包含約會、關係邊界及部分成人式網絡討論。", "why": "今天推薦它，因為你可能不是缺少更多線索，而是需要有人提醒你：讓你一直猜的關係，本身就是一個信號。"}, "10": {"theme": "電影獎項預測與影迷閒聊", "focus": "Tablo｜2026 奧斯卡提名", "summary": "逐項預測 2026 奧斯卡結果，以高風險玩笑和個人影評串聯演員、導演、技術獎項及電影偏好。", "warning": "", "why": "今天推薦它，因為你可能只需要有人陪你對電影認真一晚，同時又不必真的承擔任何後果。"}, "11": {"theme": "日常小事帶來的巨大煩躁", "focus": "Tablo｜Tukutz｜生活煩惱", "summary": "用幻燈片列出馬、AirPods、酒店床、Wi‑Fi 密碼、演唱會行為和 Tukutz 等一系列極具體的煩惱，節奏快、笑點密集。", "warning": "", "why": "今天推薦它，因為你不必先成為一個更有耐心的人；先把那些煩人的事痛快說出來。"}, "12": {"theme": "韓國日常便利、跨文化差異與小型科技驚喜", "focus": "Tablo｜Tukutz｜Mithra｜韓國生活文化", "summary": "從電梯按鍵取消、餐廳呼叫鈴和桌內餐具抽屜，到桌面電磁爐、數字門鎖等日常設施，Tablo 以成員出國經歷解釋這些設計為甚麼方便，也反向討論美國和韓國各自缺少的生活物品。", "warning": "", "why": "今天推薦它，因為你可能不需要處理情緒，只想讓日常世界重新變得有一點新鮮。"}, "13": {"theme": "荒誕網絡道德困境與邊界判斷", "focus": "Tablo｜Reddit AITA 投稿", "summary": "圍繞 AirPod、飛機座位、借錢、家人衝突、室友偷吃等 Reddit 式困境作判斷，在誇張案例中討論公平、邊界和常識。", "warning": "包含家庭、金錢和人際衝突案例。", "why": "今天推薦它，因為你可能不是需要別人替你站隊，而是需要一套更清楚的標準判斷哪裡越界了。"}, "14": {"theme": "年齡焦慮、交友、冒充者綜合徵與人生重啓", "focus": "Tablo｜粉絲人生提問", "summary": "集中回應粉絲提問：多大還可以追星、成年人如何交朋友、是否太晚重來、人文學科不安、冒充者綜合徵、過度思考和育兒。", "warning": "涉及自我懷疑、職業焦慮和家庭議題，但整體語氣支持性較強。", "why": "今天推薦它，因為你可能不是缺少能力，而是太久都在等一個“我終於夠格了”的時刻。"}, "15": {"theme": "Tukutz 的人生、品味、自信與成員互損", "focus": "Tukutz 主角｜Tablo 採訪｜Mithra 話題", "summary": "Hey Tablo 首位嘉賓 Tukutz 接受全英文長訪談，從童年、學 DJ、家庭和成為 YouTuber，聊到電影、書、說唱歌手、K-pop 組合、自己的代表 beat、消費願望，以及最討厭 Tablo 的五件事。", "warning": "", "why": "今天推薦它，因為你可能不需要被安慰，只想坐在三個老朋友旁邊，聽他們把彼此說得又壞又準確。"}, "16": {"theme": "K-pop 合作曲幕後與音樂策展", "focus": "Tablo｜多位 K-pop 合作藝人", "summary": "Tablo 建立一張“絕對偏心”的合作歌單，分享 Born Hater、Stray Kids、SUGA、Hoshi、CL、Zico、RM、Taeyang 等合作幕後。", "warning": "", "why": "今天推薦它，因為你可能不只是想聽歌，而是想知道一首歌為甚麼會遇見這些人。"}, "17": {"theme": "衝動購買、數字注意力與物品背後的理想生活", "focus": "Tablo｜家人｜科技與收藏", "summary": "Tablo 丟掉 Apple Watch 後開始尋找懷錶，繼而討論 dumb phone、Jellycat、紀念日禮物、未來感家電和難以丟棄物品；核心逐漸從“想買甚麼”轉向手機如何吞噬時間，以及物品為何承載身份、記憶和對另一種生活的想象。", "warning": "涉及消費衝動和屏幕時間焦慮，但不提供財務建議。", "why": "今天推薦它，因為你可能不是真的需要再買一件東西，而是想更接近某種想象中的自己。"}, "18": {"theme": "荒誕超能力與高能想象游戲", "focus": "Tablo｜Reddit 腦洞", "summary": "對 Reddit 上極其不實用的超能力進行分級，包括飛行、時間旅行、讀心、傳送到黑粉身邊等，是純度很高的腦洞喜劇。", "warning": "", "why": "今天推薦它，因為你不需要把心情解釋清楚；先去評選幾個很爛的超能力就好。"}, "19": {"theme": "韓國宵夜文化與食物陪伴", "focus": "Tablo｜韓國宵夜", "summary": "用世界杯淘汰賽方式評選韓國最佳宵夜，從炸雞、披薩、豬蹄、拉麵到烤腸和零食，邊吃邊聊食物記憶。", "warning": "", "why": "今天推薦它，因為你可能不缺一頓飯，只是希望吃飯的時候房間里有人熱鬧地說話。"}, "20": {"theme": "有毒友誼、成長變化與關係邊界", "focus": "Tablo｜粉絲友誼投稿｜Epik High 長期友情", "summary": "通過粉絲投稿討論賬號被黑、冒充身份、因搬家和成長被指責、被朋友利用及家庭介入等背叛經歷；Tablo 強調真正的朋友能夠容納彼此成長，也會在成功和失敗時暴露關係的真實質量。", "warning": "包含賬號入侵、操控、家庭衝突、被打和關係決裂等投稿。", "why": "今天推薦它，因為你可能已經花太久證明自己是一個好朋友，卻沒有問這段關係有沒有好好對待你。"}, "21": {"theme": "效率神話、日常結構與適合自己的節奏", "focus": "Tablo｜Mithra｜Tukutz｜名人作息", "summary": "比較名人、作家、偶像和 Epik High 成員的每日作息，在吐槽極端自律的同時討論結構、措辭和現實可持續性。", "warning": "", "why": "今天推薦它，因為你可能不需要更狠地管理自己，而是需要一套不會讓你每天都失敗的節奏。"}, "22": {"theme": "臨場信心、音樂能量與允許多種情緒共存", "focus": "Tablo｜Haru｜電影原聲歌單", "summary": "Tablo 為考試、面試、演出和運動建立電影原聲高能歌單，從《教父》、Rocky、《Skyfall》到 Disney、Queen 等歌曲，說明音樂如何提供自信；同時強調真正的力量不是壓掉悲傷，而是把悲傷、孤獨和痛苦一起轉化成行動能量。", "warning": "包含少量關於低落和壓力的表達；核心為娛樂性動力歌單。", "why": "今天推薦它，因為你不需要等到完全不緊張；先給自己一首能夠走進場上的歌。"}, "23": {"theme": "Epik High 成團史、成員初見與身份糾錯", "focus": "Tablo｜Mithra｜Tukutz｜成團歷史", "summary": "Tablo 逐條修正 Wikipedia 中的 Epik High 信息，並延伸出與 Mithra、Tukutz 初見、成團、製作分工和早年奮鬥的故事。", "warning": "", "why": "今天推薦它，因為你可能不是想記住更多資料，而是想知道這三個人為甚麼會一直走在一起。"}, "24": {"theme": "電影作為成長、心碎與人生選擇的間接答案", "focus": "Tablo｜電影片單｜Haru｜Mithra/Tukutz", "summary": "Tablo 根據 Letterboxd 清單挑選“變老前值得看”的電影，以《千與千尋》談不理想環境中的投入，以《美麗心靈的永恆陽光》談心碎與失去，再延伸到工作、家庭、野心、卓越、AI 和為重要的人堅持。", "warning": "討論心碎、失去、家庭壓力及部分電影中的沈重情節；推薦可能包含劇情提示。", "why": "今天推薦它，因為你可能還不想談自己；先借一部電影，把自己的問題放遠一點看。"}, "25": {"theme": "未來迷茫、職業選擇、家庭與創造力", "focus": "Tablo｜粉絲人生提問", "summary": "廣泛的人生建議集，涵蓋不知道夢想和職業、青少年育兒、英語學習、職場同事、訂婚、年齡、婚姻和 hustle culture 中的創造力。", "warning": "包含職業、家庭、育兒和婚姻議題；建議為個人經驗而非專業意見。", "why": "今天推薦它，因為你不必先知道一生要去哪裡；先用下一次嘗試，排除一條不適合的路。"}, "26": {"theme": "Epik High 代表作的風險、堅持與隱藏製作故事", "focus": "Tablo｜Mithra｜Tukutz｜Epik High 代表作", "summary": "以 Jensen Huang 寫下“Love Love Love”的新聞開場，Tablo 選擇十首有未公開故事、且曾證明質疑者錯誤的 Epik High 代表作；從《Fan》的跑步舞、《Peace Day》的零預算與擅自換主打，到其他經典歌曲，串聯創作風險、團隊分歧和職業轉折。", "warning": "涉及早期事業失敗、公司分歧和創作壓力，整體為鼓舞型幕後故事。", "why": "今天推薦它，因為你可能需要的不是所有人同意，而是重新記得自己為甚麼做出那個選擇。"}, "27": {"theme": "粉絲身份、跨界合作與年輕創作者成長", "focus": "Chase Infiniti｜Hongjoong｜Mingi｜Tablo", "summary": "Chase Infiniti 與 ATEEZ 成員 Hongjoong、Mingi 同場，聊合作 MV、長期粉絲經歷、表演、試鏡、練習生故事、焦慮和職業成長。", "warning": "", "why": "今天推薦它，因為你過去認真喜歡過的東西，可能不是旁枝，而是未來機會能夠認出你的方式。"}, "28": {"theme": "K-pop 鬼故事、錄音室都市傳說與幽默驚嚇", "focus": "Tablo｜K-pop 都市傳說｜Epik High 經歷", "summary": "收集 K-pop 錄音和 MV 中的鬼故事，從 Golden、BTS Wings、BIGBANG 到 Epik High 親歷，以輕喜劇方式講懸疑和靈異。", "warning": "包含鬼故事、睡眠癱瘓和懸疑描述；害怕靈異內容時不建議主推。", "why": "今天推薦它，因為你想要的不是純恐怖，而是一群人邊講鬼故事、邊隨時把氣氛笑回來的感覺。"}, "29": {"theme": "人人經歷卻很少說的日常小尷尬", "focus": "Tablo｜日常共同體驗｜Tukutz 客串", "summary": "討論撞到麻筋、聽不清對話、約會前等待模式、科技操作、獨自吃飯和忘記進房間目的等共同的小型崩潰。", "warning": "", "why": "今天推薦它，因為你可能已經沒有力氣解決問題；這一集只陪你承認，生活里的小事真的也會讓人累。"}}};
+  const QUICK_I18N={"zh-CN": ["最近工作好累，只想有人陪着。", "我的作品一直没人看，坚持还有意义吗？", "朋友总在利用我，我该结束这段友情吗？", "刚分手，不想被分析，只想笑一下。", "我三十多岁还追星，是不是很幼稚？", "随便抽一集，但不要太吵。"], "zh-Hant": ["最近工作好累，只想有人陪著。", "我的作品一直沒人看，堅持還有意義嗎？", "朋友總在利用我，我該結束這段友情嗎？", "剛分手，不想被分析，只想笑一下。", "我三十多歲還追星，是不是很幼稚？", "隨便抽一集，但不要太吵。"], "en": ["Work has drained me. I just want some company.", "No one seems to notice my work. Is it still worth continuing?", "A friend keeps taking advantage of me. Should I end the friendship?", "I just had a breakup. Don't analyze it—I only want to laugh.", "I'm in my thirties and still a fan. Is that childish?", "Pick one for me, but nothing too loud."], "ko": ["일 때문에 너무 지쳤어요. 그냥 누군가 곁에 있었으면 해요.", "내 작품을 아무도 보지 않아요. 계속하는 게 의미가 있을까요?", "친구가 계속 나를 이용하는 것 같아요. 이 관계를 끝내야 할까요?", "방금 이별했어요. 분석 말고 그냥 웃고 싶어요.", "30대에도 덕질하는 게 유치한가요?", "아무거나 골라 주세요. 너무 시끄러운 건 빼고요."]};
+  const MENU_I18N={"zh-CN": {"Comfort Soup": ["被理解与安慰", "适合需要被接住、允许自己慢一点的时刻。"], "Midnight Ramen": ["低能量陪伴", "不急着解决问题，只想有人陪着、听点声音。"], "Roast Special": ["吐槽与释放", "把烦恼说出来、笑出来，给情绪一个出口。"], "Sweet Dessert": ["轻松与好奇", "想换个频道、发现有趣故事或单纯开心一点。"], "Slow Brew": ["思考与整理", "适合慢慢理解自己、关系与生活阶段。"], "Chef's Special": ["希望与人生视角", "需要勇气、方向感、创作灵感或重新开始。"]}, "zh-Hant": {"Comfort Soup": ["被理解與安慰", "適合需要被接住、允許自己慢一點的時刻。"], "Midnight Ramen": ["低能量陪伴", "不急著解決問題，只想有人陪著、聽點聲音。"], "Roast Special": ["吐槽與釋放", "把煩惱說出來、笑出來，給情緒一個出口。"], "Sweet Dessert": ["輕鬆與好奇", "想換個頻道、發現有趣故事或單純開心一點。"], "Slow Brew": ["思考與整理", "適合慢慢理解自己、關係與生活階段。"], "Chef's Special": ["希望與人生視角", "需要勇氣、方向感、創作靈感或重新開始。"]}, "en": {"Comfort Soup": ["Understanding & comfort", "For moments when you need to feel held and move a little slower."], "Midnight Ramen": ["Low-energy company", "No need to solve anything—just have a voice in the room."], "Roast Special": ["Rant & release", "Say it, laugh at it, and give the emotion somewhere to go."], "Sweet Dessert": ["Lightness & curiosity", "Change the channel, find a curious story, or simply feel lighter."], "Slow Brew": ["Reflection & sorting things out", "For slowly understanding yourself, relationships, and life stages."], "Chef's Special": ["Hope & perspective", "For courage, direction, creative energy, or a fresh start."]}, "ko": {"Comfort Soup": ["이해와 위로", "누군가에게 받아들여지고 조금 천천히 가고 싶은 순간에."], "Midnight Ramen": ["저에너지 동행", "문제를 해결하지 않아도 괜찮아요. 방 안에 목소리만 있어도 되는 순간."], "Roast Special": ["투덜거림과 해소", "답답함을 말하고 웃어 넘기며 감정의 출구를 만들어요."], "Sweet Dessert": ["가벼움과 호기심", "채널을 바꾸고 흥미로운 이야기를 만나거나 그냥 조금 즐거워지고 싶을 때."], "Slow Brew": ["생각과 정리", "나 자신, 관계, 삶의 단계를 천천히 이해하고 싶을 때."], "Chef's Special": ["희망과 관점", "용기, 방향, 창작 영감, 새로운 시작이 필요할 때."]}};
+  const OPENING={"zh-CN": {"escape": "听起来，你今天不是来找答案的。先不用把事情想通，也不用急着把自己调整好。", "boundaries": "这段关系让你累的，可能不只是一次冲突，而是你已经反复怀疑：自己到底有没有资格说“不”。", "creative": "真正让人泄气的可能不只是作品暂时没人看，而是你开始怀疑：继续做下去还有没有意义。", "hope": "你担心的可能不只是下一步怎么走，而是自己是不是已经落后太久、错过太多了。", "fandom": "你真正想确认的，可能不是追星够不够成熟，而是喜欢这些东西的自己有没有必要被否定。", "company": "你现在可能没有力气继续处理问题，只是想让房间里有一点不需要你回应的声音。", "validation": "真正累人的可能不只是事情本身，而是你已经没力气再解释：为什么这些小事也会把人耗光。", "release": "有些烦恼不够大到值得解决，却足够一点点磨掉耐心。今天先不用讲道理。", "clarity": "你现在缺的可能不是更多意见，而是一个能把混乱分开、让下一步稍微清楚一点的角度。", "laugh": "收到。今天不一定要解决什么，先让脑袋换一个频道，把心情稍微松开一点。", "default": "听起来，你现在更需要的不是马上把事情解决，而是先找到一个能让心里松一点的入口。"}, "zh-Hant": {"escape": "聽起來，你今天不是來找答案的。先不用把事情想通，也不用急著把自己調整好。", "boundaries": "這段關係讓你累的，可能不只是一次衝突，而是你已經反覆懷疑：自己到底有沒有資格說「不」。", "creative": "真正讓人洩氣的可能不只是作品暫時沒人看，而是你開始懷疑：繼續做下去還有沒有意義。", "hope": "你擔心的可能不只是下一步怎麼走，而是自己是不是已經落後太久、錯過太多了。", "fandom": "你真正想確認的，可能不是追星夠不夠成熟，而是喜歡這些東西的自己有沒有必要被否定。", "company": "你現在可能沒有力氣繼續處理問題，只是想讓房間裡有一點不需要你回應的聲音。", "validation": "真正累人的可能不只是事情本身，而是你已經沒力氣再解釋：為什麼這些小事也會把人耗光。", "release": "有些煩惱不夠大到值得解決，卻足夠一點點磨掉耐心。今天先不用講道理。", "clarity": "你現在缺的可能不是更多意見，而是一個能把混亂分開、讓下一步稍微清楚一點的角度。", "laugh": "收到。今天不一定要解決什麼，先讓腦袋換一個頻道，把心情稍微鬆開一點。", "default": "聽起來，你現在更需要的不是馬上把事情解決，而是先找到一個能讓心裡鬆一點的入口。"}, "en": {"escape": "It sounds like you are not here for an answer tonight. You do not have to make sense of everything or fix your mood right away.", "boundaries": "What is exhausting may be more than one conflict—you may have been asking yourself for a while whether you are allowed to say no.", "creative": "The hardest part may not be that your work is unseen right now, but that you are starting to wonder whether continuing still means anything.", "hope": "You may be worried about more than the next step—you may be afraid you have fallen too far behind or missed too much.", "fandom": "The real question may not be whether fandom is mature enough, but whether the part of you that loves it deserves to be dismissed.", "company": "You may not have the energy to process anything right now. Maybe you only need a voice in the room that asks nothing from you.", "validation": "The tiring part may not only be the events themselves, but having no energy left to explain why small things can wear a person down.", "release": "Some problems are not big enough to solve, but still chip away at your patience. No need to be reasonable tonight.", "clarity": "You may not need more opinions. You may need one angle that separates the mess and makes the next step a little clearer.", "laugh": "Got it. Nothing has to be solved tonight—let us change the channel in your head and loosen the mood a little.", "default": "It sounds like you do not need to solve everything immediately. First, let us find a gentler way into the feeling."}, "ko": {"escape": "오늘은 답을 찾으러 온 게 아닌 것 같아요. 지금 당장 모든 걸 이해하거나 기분을 고칠 필요는 없어요.", "boundaries": "당신을 지치게 한 건 한 번의 다툼만이 아닐 수 있어요. 오랫동안 내가 “싫다”고 말할 자격이 있는지 의심해 왔을지도 몰라요.", "creative": "힘든 건 작품이 당장 보이지 않는다는 사실보다, 계속 만드는 일이 아직 의미가 있는지 의심하기 시작했다는 점일 수 있어요.", "hope": "걱정되는 건 다음 한 걸음만이 아니라, 너무 늦었거나 너무 많은 것을 놓쳤다는 두려움일지도 몰라요.", "fandom": "정말 확인하고 싶은 건 덕질이 충분히 성숙한가가 아니라, 그것을 좋아하는 나를 부정해야 하는가일지도 몰라요.", "company": "지금은 문제를 더 처리할 힘이 없을 수 있어요. 아무 대답도 요구하지 않는 목소리가 방 안에 있는 것만 필요할지도 몰라요.", "validation": "힘든 건 사건 자체만이 아니라, 이런 작은 일도 사람을 지치게 한다는 걸 설명할 에너지마저 없다는 점일 수 있어요.", "release": "해결할 만큼 큰 문제는 아니지만 인내심을 조금씩 깎아 먹는 일들이 있어요. 오늘은 굳이 이성적일 필요 없어요.", "clarity": "더 많은 의견보다, 뒤엉킨 것을 나누고 다음 한 걸음을 조금 선명하게 만드는 시선이 필요할 수 있어요.", "laugh": "알겠어요. 오늘은 아무것도 해결하지 않아도 돼요. 머릿속 채널을 바꾸고 기분을 조금 느슨하게 해 봐요.", "default": "지금 필요한 건 당장 모든 걸 해결하는 일보다, 마음이 조금 풀릴 수 있는 입구를 찾는 일 같아요."}};
+  const TRAD_TO_SIMP={"丟": "丢", "並": "并", "乾": "干", "佔": "占", "來": "来", "係": "系", "個": "个", "們": "们", "傳": "传", "傷": "伤", "價": "价", "兒": "儿", "內": "内", "別": "别", "剛": "刚", "創": "创", "劇": "剧", "動": "动", "務": "务", "勞": "劳", "區": "区", "卻": "却", "厭": "厌", "員": "员", "問": "问", "啓": "启", "喪": "丧", "單": "单", "嗎": "吗", "嘗": "尝", "嚇": "吓", "嚴": "严", "國": "国", "圍": "围", "團": "团", "堅": "坚", "報": "报", "場": "场", "壓": "压", "壞": "坏", "夠": "够", "夢": "梦", "奧": "奥", "奮": "奋", "娛": "娱", "學": "学", "實": "实", "寫": "写", "專": "专", "尋": "寻", "對": "对", "導": "导", "尷": "尴", "屍": "尸", "屜": "屉", "帶": "带", "幾": "几", "廁": "厕", "廣": "广", "廳": "厅", "張": "张", "強": "强", "後": "后", "從": "从", "復": "复", "徵": "征", "恆": "恒", "惱": "恼", "愛": "爱", "態": "态", "慮": "虑", "憶": "忆", "應": "应", "懷": "怀", "懸": "悬", "懼": "惧", "戀": "恋", "戲": "戏", "捨": "舍", "採": "采", "換": "换", "損": "损", "擇": "择", "擊": "击", "擔": "担", "據": "据", "敗": "败", "數": "数", "斷": "断", "於": "于", "時": "时", "暫": "暂", "書": "书", "會": "会", "東": "东", "條": "条", "棄": "弃", "業": "业", "極": "极", "構": "构", "樂": "乐", "標": "标", "機": "机", "歡": "欢", "歲": "岁", "歷": "历", "歸": "归", "氣": "气", "決": "决", "沒": "没", "測": "测", "準": "准", "溝": "沟", "漸": "渐", "潰": "溃", "濫": "滥", "為": "为", "無": "无", "煩": "烦", "熱": "热", "燈": "灯", "爐": "炉", "爛": "烂", "爾": "尔", "狀": "状", "獎": "奖", "獨": "独", "現": "现", "環": "环", "產": "产", "異": "异", "瘋": "疯", "瘓": "痪", "療": "疗", "癒": "愈", "癱": "瘫", "發": "发", "確": "确", "碼": "码", "禮": "礼", "種": "种", "積": "积", "節": "节", "簡": "简", "籤": "签", "糾": "纠", "紀": "纪", "約": "约", "紅": "红", "納": "纳", "純": "纯", "級": "级", "終": "终", "組": "组", "結": "结", "絕": "绝", "絡": "络", "給": "给", "絲": "丝", "經": "经", "綜": "综", "網": "网", "緊": "紧", "緒": "绪", "線": "线", "練": "练", "總": "总", "繞": "绕", "繼": "继", "續": "续", "罰": "罚", "義": "义", "習": "习", "聞": "闻", "聯": "联", "聲": "声", "職": "职", "聽": "听", "腦": "脑", "腸": "肠", "臨": "临", "與": "与", "舊": "旧", "蓋": "盖", "薦": "荐", "薩": "萨", "藝": "艺", "處": "处", "號": "号", "術": "术", "衝": "冲", "裡": "里", "製": "制", "見": "见", "視": "视", "親": "亲", "覺": "觉", "觀": "观", "訂": "订", "計": "计", "討": "讨", "記": "记", "訪": "访", "設": "设", "許": "许", "評": "评", "試": "试", "話": "话", "該": "该", "誇": "夸", "認": "认", "誕": "诞", "語": "语", "誤": "误", "說": "说", "誼": "谊", "調": "调", "談": "谈", "論": "论", "講": "讲", "證": "证", "識": "识", "譜": "谱", "議": "议", "護": "护", "讀": "读", "變": "变", "讓": "让", "豬": "猪", "財": "财", "責": "责", "買": "买", "費": "费", "資": "资", "賓": "宾", "質": "质", "賬": "账", "購": "购", "賽": "赛", "趕": "赶", "趨": "趋", "軟": "软", "較": "较", "載": "载", "輕": "轻", "輸": "输", "轉": "转", "轟": "轰", "辦": "办", "辭": "辞", "辯": "辩", "這": "这", "進": "进", "運": "运", "過": "过", "達": "达", "遠": "远", "適": "适", "遲": "迟", "選": "选", "還": "还", "邊": "边", "釋": "释", "鈴": "铃", "錄": "录", "錢": "钱", "錯": "错", "錶": "表", "鍵": "键", "鎖": "锁", "鏈": "链", "鏡": "镜", "長": "长", "門": "门", "開": "开", "閒": "闲", "間": "间", "閱": "阅", "關": "关", "陽": "阳", "隊": "队", "際": "际", "隨": "随", "險": "险", "隱": "隐", "雞": "鸡", "離": "离", "難": "难", "電": "电", "靈": "灵", "韌": "韧", "韓": "韩", "項": "项", "預": "预", "頓": "顿", "題": "题", "願": "愿", "類": "类", "風": "风", "飛": "飞", "飯": "饭", "饋": "馈", "馬": "马", "驗": "验", "驚": "惊", "體": "体", "鬆": "松", "鬥": "斗", "鬧": "闹", "鮮": "鲜", "鳴": "鸣", "麗": "丽", "麵": "面", "麼": "么", "點": "点", "齡": "龄", "龍": "龙"};
+  const supported=['zh-CN','en','ko','zh-Hant'];
+  let savedLanguage='';try{savedLanguage=localStorage.getItem('heyTabloLanguage')||''}catch(error){}
+  let currentLanguage=supported.includes(savedLanguage)?savedLanguage:'zh-CN';
+  let applyingLanguage=false;
+
+  const text=(key)=>UI[currentLanguage]?.[key]||UI['zh-CN'][key]||key;
+  const setText=(element,value)=>{if(element&&element.textContent!==value)element.textContent=value};
+  const setAttr=(element,name,value)=>{if(element&&element.getAttribute(name)!==value)element.setAttribute(name,value)};
+  const simplifyTraditional=(value)=>String(value||'').replace(/[\u3400-\u9fff]/g,ch=>TRAD_TO_SIMP[ch]||ch);
+  const episodeCopy=(episode)=>{
+    if(currentLanguage==='zh-CN')return {theme:episode.coreThemeZh,focus:episode.memberOrGuestFocus,summary:episode.summaryZh,warning:episode.contentWarning,why:episode.curation.whyTodayZh};
+    return EP_I18N[currentLanguage]?.[String(episode.episodeNumber)]||EP_I18N.en[String(episode.episodeNumber)];
+  };
+
+  const BASE_PARSE_INTENT=parseIntent;
+  const multilingualHints=[
+    [/(tired|exhausted|drained|burned out|burnt out|지쳤|피곤|힘이 없|번아웃)/i,'累 疲惫 没力气'],
+    [/(work stress|after work|overtime|boss|office|직장|업무|야근|퇴근)/i,'工作压力 加班 职场'],
+    [/(anxious|anxiety|nervous|worried|불안|긴장|걱정)/i,'焦虑 紧张 担心'],
+    [/(lonely|alone|no one around|외로|혼자|아무도 없)/i,'孤独 一个人 没人陪'],
+    [/(bored|random|anything|don't know what to watch|심심|아무거나|뭘 볼지 모르)/i,'无聊 随便 随机 不知道看什么'],
+    [/(sad|down|heartbroken|우울|슬퍼|속상)/i,'难过 伤心 低落'],
+    [/(breakup|broke up|ex-boyfriend|ex-girlfriend|이별|헤어졌|전 애인)/i,'分手 失恋 前任'],
+    [/(friend.*use|toxic friend|betray|one-sided friendship|친구.*이용|유해한 친구|배신|일방적)/i,'朋友利用 有毒朋友 背叛 单方面付出'],
+    [/(career|future|lost in life|don't know what to do|진로|미래|인생.*모르|막막)/i,'职业 未来 不知道做什么 没有方向'],
+    [/(creative block|no inspiration|no one sees my work|창작|영감.*없|작품.*아무도)/i,'创作 没灵感 作品没人看 坚持到底'],
+    [/(study|exam|homework|interview|공부|시험|과제|면접)/i,'学习 考试 作业 面试'],
+    [/(eat alone|eating alone|혼밥|혼자.*먹)/i,'一个人吃饭 陪我吃'],
+    [/(commute|subway|on my way home|통근|지하철|집에 가는 길)/i,'通勤 地铁 回家路上'],
+    [/(before sleep|bedtime|going to bed|잠들기 전|자기 전)/i,'睡前 准备睡'],
+    [/(laugh|funny|make me laugh|웃고 싶|재밌|웃긴)/i,'想笑 搞笑 好笑 笑一下'],
+    [/(company|someone talking|background audio|keep me company|곁에|누가 말|배경음|동행)/i,'陪我 陪伴 有人说话 背景音'],
+    [/(advice|what should i do|be honest|조언|어떻게 해야|솔직하게)/i,'建议 怎么办 告诉我实话'],
+    [/(reflect|think deeply|sort my thoughts|생각 정리|깊이 생각|정리하고 싶)/i,'思考 理清 整理思绪'],
+    [/(motivation|courage|confidence|동기|용기|자신감|힘을 줘)/i,'动力 鼓起勇气 自信'],
+    [/(comfort|understood|relatable|위로|이해받|공감)/i,'安慰 被理解 共鸣'],
+    [/(movie|oscars|letterboxd|영화|오스카)/i,'电影 奥斯卡'],
+    [/(song story|behind the song|behind-the-scenes|노래.*비하인드|곡 이야기|제작 비하인드)/i,'歌曲幕后 制作幕后 故事'],
+    [/(korea|korean culture|한국 문화|한국 생활)/i,'韩国 韩国文化'],
+    [/(food|late-night snack|야식|음식|먹을 것)/i,'夜宵 美食 吃什么'],
+    [/(ghost|spooky|paranormal|귀신|괴담|오싹)/i,'鬼故事 灵异'],
+    [/(tukutz|투컷)/i,'tukutz 图酷茨'],
+    [/(ateez|hongjoong|mingi|에이티즈|홍중|민기)/i,'ateez hongjoong mingi'],
+    [/(do not analyze|no advice|just distract me|분석하지|조언 말고|그냥 잊고)/i,'不要分析 不想听建议 转移注意力'],
+    [/(not too loud|quiet|low stimulation|너무 시끄럽지|조용|저자극)/i,'不要太吵 安静 低刺激'],
+    [/(afraid of ghosts|no ghosts|귀신 무서|괴담 싫)/i,'怕鬼 不要鬼 不要灵异']
+  ];
+  parseIntent=function(message){
+    const original=String(message||'');
+    const simplified=simplifyTraditional(original);
+    const hints=[];
+    multilingualHints.forEach(([pattern,hint])=>{if(pattern.test(original))hints.push(hint)});
+    const result=BASE_PARSE_INTENT((simplified+' '+hints.join(' ')).trim());
+    result.originalMessage=original;
+    return result;
+  };
+
+  opening=function(i){
+    const top=i.needStates.slice(0,4),H=n=>top.includes(n),o=OPENING[currentLanguage]||OPENING['zh-CN'];
+    if(i.explicitPreferences.avoidsAdvice&&H('Need_Escape'))return o.escape;
+    if(H('Need_Boundaries'))return o.boundaries;
+    if(H('Need_CreativeInspiration')||H('Need_CreativeCourage'))return o.creative;
+    if(H('Need_Hope')||H('Need_Restart'))return o.hope;
+    if(H('Need_SelfAcceptance')&&i.situations.includes('fandom_age_anxiety'))return o.fandom;
+    if(H('Need_Company')&&i.attentionCapacity<=2)return o.company;
+    if(H('Need_Validation')&&i.emotions.includes('tired'))return o.validation;
+    if(H('Need_Release')||i.emotions.includes('irritated'))return o.release;
+    if(H('Need_Clarity')||H('Need_PracticalDirection'))return o.clarity;
+    if(H('Need_Laughter'))return o.laugh;
+    return o.default;
+  };
+  cardBullets=function(episode){
+    const localized=episodeCopy(episode);
+    const good=[localized.theme,localized.focus].filter(Boolean).join(currentLanguage==='en'?' · ':'｜');
+    const bullets=[[text('good'),good],[text('fun'),localized.summary]];
+    return `<ul class="dropBullets xhsBullets">${bullets.map(([label,copy])=>`<li><b>${esc(label)}</b><span>${esc(clipText(copy,110))}</span></li>`).join('')}</ul>`;
+  };
+  why=function(episode){return episodeCopy(episode).why||episodeCopy(episode).summary};
+  offerDirection=function(episode){
+    const offer=episode.curation.primaryOffer;
+    const map={
+      'zh-CN':{laugh:'把情绪笑出来、吐槽掉',company:'先有人陪着，不急着处理',advice:'更直接地理清下一步',reflect:'隔一点距离重新理解这件事',hope:'把一点希望和行动力找回来',curious:'用好奇心把注意力带到别处',validate:'先确认自己的感受不是小题大做',other:'从另一种陪伴方式进入'},
+      'zh-Hant':{laugh:'把情緒笑出來、吐槽掉',company:'先有人陪著，不急著處理',advice:'更直接地理清下一步',reflect:'隔一點距離重新理解這件事',hope:'把一點希望和行動力找回來',curious:'用好奇心把注意力帶到別處',validate:'先確認自己的感受不是小題大作',other:'從另一種陪伴方式進入'},
+      en:{laugh:'laugh it out and release the irritation',company:'have some company without solving anything yet',advice:'sort out a clearer next step',reflect:'look at it again from a little distance',hope:'recover some hope and momentum',curious:'move your attention through curiosity',validate:'confirm that your feelings are not an overreaction',other:'enter through a different kind of company'},
+      ko:{laugh:'웃고 투덜거리며 감정을 풀어내기',company:'해결을 서두르지 않고 누군가와 함께 있기',advice:'다음 단계를 조금 더 선명하게 정리하기',reflect:'조금 거리를 두고 다시 이해하기',hope:'희망과 움직일 힘을 조금 되찾기',curious:'호기심으로 주의를 다른 곳으로 옮기기',validate:'내 감정이 과민한 것이 아님을 확인하기',other:'다른 방식의 동행으로 들어가기'}
+    }[currentLanguage]||{};
+    if(['Offer_Laugh','Offer_Release'].includes(offer))return map.laugh;
+    if(['Offer_Company','Offer_Comfort'].includes(offer))return map.company;
+    if(offer==='Offer_PracticalAdvice')return map.advice;
+    if(['Offer_Perspective','Offer_Reflection'].includes(offer))return map.reflect;
+    if(['Offer_Hope','Offer_Motivation'].includes(offer))return map.hope;
+    if(['Offer_Curiosity','Offer_CreativeInspiration'].includes(offer))return map.curious;
+    if(offer==='Offer_Validation')return map.validate;
+    return map.other;
+  };
+  backupDiff=function(primary,backup){
+    if(currentLanguage==='en'){
+      if(primary.curation.primaryOffer!==backup.curation.primaryOffer)return `Another direction is to ${offerDirection(backup)}. It will not repeat the main recommendation's approach.`;
+      if(backup.curation.conversationEnergy<primary.curation.conversationEnergy)return 'This episode lowers the energy and moves at a gentler pace.';
+      if(backup.curation.conversationEnergy>primary.curation.conversationEnergy)return 'This one is livelier if you want to pull your energy upward.';
+      return `It uses the ${backup.curation.menuEmoji} ${backup.curation.menuCategory} route to offer a different emotional distance.`;
+    }
+    if(currentLanguage==='ko'){
+      if(primary.curation.primaryOffer!==backup.curation.primaryOffer)return `다른 방향은 “${offerDirection(backup)}”예요. 메인 추천과 같은 방식의 위로를 반복하지 않아요.`;
+      if(backup.curation.conversationEnergy<primary.curation.conversationEnergy)return '이 에피소드는 에너지를 낮추고 더 부드러운 속도로 가요.';
+      if(backup.curation.conversationEnergy>primary.curation.conversationEnergy)return '기분을 조금 끌어올리고 싶다면 이쪽이 더 활기차요.';
+      return `${backup.curation.menuEmoji} ${backup.curation.menuCategory} 방식으로 조금 다른 감정 거리를 만들어 줘요.`;
+    }
+    if(currentLanguage==='zh-Hant'){
+      if(primary.curation.primaryOffer!==backup.curation.primaryOffer)return `另一種方向是「${offerDirection(backup)}」。它不會重複主推薦的陪伴方式。`;
+      if(backup.curation.conversationEnergy<primary.curation.conversationEnergy)return '這一集會把節奏放低一點。';
+      if(backup.curation.conversationEnergy>primary.curation.conversationEnergy)return '這一集會更熱鬧一點，適合想把狀態往上拉的時候。';
+      return `它會用 ${backup.curation.menuEmoji} ${backup.curation.menuCategory} 的方式，換一個情緒距離陪你。`;
+    }
+    if(primary.curation.primaryOffer!==backup.curation.primaryOffer)return `另一种方向是「${offerDirection(backup)}」。它不会重复主推荐的陪伴方式。`;
+    if(backup.curation.conversationEnergy<primary.curation.conversationEnergy)return '这一集会把节奏放低一点。';
+    if(backup.curation.conversationEnergy>primary.curation.conversationEnergy)return '这一集会更热闹一点，适合想把状态往上拉的时候。';
+    return `它会用 ${backup.curation.menuEmoji} ${backup.curation.menuCategory} 的方式，换一个情绪距离陪你。`;
+  };
+
+  renderLibraryTabs=function(){
+    const tabs=$('#libraryCategoryTabs');
+    const counts=EPISODES.reduce((acc,episode)=>{const key=episode.curation.menuCategory;acc[key]=(acc[key]||0)+1;return acc},{});
+    tabs.innerHTML=[`<button type="button" class="${activeLibraryCategory==='all'?'active':''}" data-library-category="all">${text('all')} <span>${EPISODES.length}</span></button>`,...MENU_LIBRARY_ORDER.map(key=>{const meta=MENU_LIBRARY_META[key];return `<button type="button" class="${activeLibraryCategory===key?'active':''}" data-library-category="${esc(key)}">${meta.emoji} ${esc(meta.label)} <span>${counts[key]||0}</span></button>`})].join('');
+    tabs.querySelectorAll('[data-library-category]').forEach(button=>{button.onclick=()=>{activeLibraryCategory=button.dataset.libraryCategory;renderLibraryTabs();renderEpisodeLibrary()}});
+  };
+  libraryEpisodeCard=function(episode){
+    const title=splitTitle(episode.title),copy=episodeCopy(episode);
+    return `<a class="libraryEpisode youtubeLibraryLink" href="${esc(episode.youtubeUrl)}" aria-label="${esc(text('accept'))} EP.${episode.episodeNumber} ${esc(title)}"><div class="libraryThumb"><img src="${esc(youtubeThumb(episode.youtubeUrl))}" alt="EP.${episode.episodeNumber} ${esc(title)} thumbnail" onerror="this.classList.add('isHidden')"><div class="libraryThumbFallback">HEY TABLO</div><span>EP.${episode.episodeNumber}</span></div><div class="libraryEpisodeCopy"><strong>EP.${episode.episodeNumber} · ${esc(title)}</strong><p>${esc(copy.summary)}</p><div class="libraryEpisodeMeta"><span>${episode.curation.menuEmoji} ${esc(MENU_LIBRARY_META[episode.curation.menuCategory]?.label||episode.curation.menuCategory)}</span><span>${esc(episode.duration||'')}</span></div></div><span class="libraryChevron">›</span></a>`;
+  };
+  libraryEpisodeMatches=function(episode,query){
+    if(!query)return true;
+    const copy=episodeCopy(episode);
+    const haystack=[episode.title,copy.theme,copy.summary,copy.focus,...(episode.mainTopics||[]),...(episode.curation.recommendedWhen||[])].join(' ').toLowerCase();
+    return haystack.includes(String(query).toLowerCase());
+  };
+  renderEpisodeLibrary=function(){
+    const query=($('#librarySearchInput')?.value||'').trim(),content=$('#libraryContent');
+    const categories=activeLibraryCategory==='all'?MENU_LIBRARY_ORDER:[activeLibraryCategory];
+    const groups=categories.map(key=>{
+      const meta=MENU_LIBRARY_META[key]||{emoji:'🎧',label:key,description:''};
+      const entries=EPISODES.filter(e=>e.curation.menuCategory===key).filter(e=>libraryEpisodeMatches(e,query)).sort((a,b)=>a.episodeNumber-b.episodeNumber);
+      if(!entries.length)return '';
+      return `<section class="libraryGroup" id="library-${key.replace(/\s+/g,'-')}"><header><div class="libraryGroupTitle"><span>${meta.emoji}</span><div><h2>${esc(meta.label)}</h2><p>${esc(meta.description)}</p></div></div><b>${entries.length} ${text('episodes')}</b></header><div class="libraryEpisodeList">${entries.map(libraryEpisodeCard).join('')}</div></section>`;
+    }).join('');
+    content.innerHTML=groups||`<div class="libraryEmpty"><span>⌕</span><strong>${text('emptyLibrary')}</strong><p>${text('emptyLibraryHint')}</p></div>`;
+    content.querySelectorAll('.youtubeLibraryLink').forEach(link=>{link.addEventListener('click',event=>{const url=link.getAttribute('href');if(!url)return;event.preventDefault();window.location.href=url})});
+  };
+
+  function createLanguageControl(){
+    const header=document.querySelector('.iosChatHead');
+    if(!header||document.getElementById('languageButton'))return;
+    const more=header.querySelector('.moreButton');
+    const button=document.createElement('button');
+    button.type='button';button.id='languageButton';button.className='iosHeaderButton languageButton';
+    const menu=document.createElement('div');menu.id='languageMenu';menu.className='languageMenu';menu.hidden=true;
+    const labels={'zh-CN':['简体中文','简'],'en':['English','EN'],'ko':['한국어','한'],'zh-Hant':['繁體中文','繁']};
+    menu.innerHTML=supported.map(lang=>`<button type="button" data-language="${lang}"><span>${labels[lang][0]}</span><span>${labels[lang][1]}</span></button>`).join('');
+    header.insertBefore(button,more);document.body.appendChild(menu);
+    button.addEventListener('click',event=>{event.stopPropagation();menu.hidden=!menu.hidden});
+    menu.addEventListener('click',event=>{const option=event.target.closest('[data-language]');if(!option)return;setLanguage(option.dataset.language);menu.hidden=true});
+    document.addEventListener('click',event=>{if(!menu.hidden&&!menu.contains(event.target)&&event.target!==button)menu.hidden=true});
+  }
+
+  function rebuildQuickReplies(){
+    const prompts=QUICK_I18N[currentLanguage]||QUICK_I18N['zh-CN'];
+    const legacy=document.querySelector('#quick');
+    if(legacy){legacy.innerHTML='';prompts.forEach(prompt=>{const button=document.createElement('button');button.type='button';button.textContent=prompt;button.dataset.quickValue=prompt;button.onclick=()=>{if(typeof setComposerInput==='function')setComposerInput(prompt,{focus:false,collapse:true})};legacy.appendChild(button)})}
+    const list=document.querySelector('.stableQuickList');
+    if(list){
+      list.innerHTML='';
+      prompts.forEach(prompt=>{
+        const chip=document.createElement('button');chip.type='button';chip.className='stableQuickChip';chip.textContent=prompt;
+        chip.addEventListener('click',event=>{event.preventDefault();event.stopPropagation();chip.disabled=true;chip.classList.add('sending');const stableInput=document.querySelector('.stableInputForm input');const stableSend=document.querySelector('.stableInputForm button');if(stableInput){stableInput.value='';stableInput.blur()}if(stableSend)stableSend.disabled=true;document.querySelectorAll('.stablePanel').forEach(panel=>panel.classList.remove('open'));document.querySelectorAll('.stableToolButton').forEach(btn=>btn.classList.remove('active'));sendMessage(prompt);setTimeout(()=>{chip.disabled=false;chip.classList.remove('sending')},500)});
+        list.appendChild(chip);
+      });
+    }
+  }
+
+  function localizeRecommendationCards(root=document){
+    root.querySelectorAll?.('.airDropRecommendation').forEach(block=>{
+      setText(block.querySelector('.airdropTitleRow strong'),text('shareWith'));
+      setText(block.querySelector('.airdropTitleRow span'),text('swipe'));
+      block.querySelectorAll('.airdropCard').forEach(card=>{
+        const match=(card.querySelector('.episodeBadge')?.textContent||card.querySelector('h2')?.textContent||'').match(/EP\.(\d+)/i);
+        if(!match)return;const episode=EPISODES.find(e=>e.episodeNumber===Number(match[1]));if(!episode)return;
+        const localizationToken=currentLanguage+':'+episode.episodeNumber;
+        if(card.dataset.i18nToken!==localizationToken){
+          setText(card.querySelector('.dropHeader p'),text('shareOne'));
+          const bullets=card.querySelector('.dropBullets');if(bullets)bullets.outerHTML=cardBullets(episode);
+          const warning=card.querySelector('.dropWarning'),warningCopy=episodeCopy(episode).warning;
+          if(warning){if(warningCopy)setText(warning,text('contentWarning')+warningCopy);else warning.remove()}
+          const labels=card.querySelectorAll('.dropScores b');if(labels[0])setText(labels[0],text('scoreFunny'));if(labels[1])setText(labels[1],text('scoreComfort'));if(labels[2])setText(labels[2],text('scoreReflection'));
+          setText(card.querySelector('[data-drop-decline]'),text('decline'));setText(card.querySelector('.dropActions a'),text('accept'));
+          card.dataset.i18nToken=localizationToken;
+        }
+      });
+      setText(block.querySelector('[data-act="another"]'),text('another'));
+      const copyButton=block.querySelector('[data-act="copy"]');if(copyButton){const copied=['已复制','已複製','Copied','복사됨'].includes(copyButton.textContent.trim());setText(copyButton,copied?text('copied'):text('copy'))}
+      setAttr(block.querySelector('[data-stage-nav="primary"]'),'aria-label',text('previous'));
+      setAttr(block.querySelector('[data-stage-nav="secondary"]'),'aria-label',text('next'));
+      const primary=block.querySelector('[data-card="primary"]'),secondary=block.querySelector('[data-card="secondary"]');
+      if(primary)setAttr(primary,'aria-label',text('mainRec'));if(secondary)setAttr(secondary,'aria-label',text('altRec'));
+    });
+  }
+
+  const bubbleTranslations={
+    '今天想聊什么？':{'zh-Hant':'今天想聊什麼？',en:'What would you like to talk about today?',ko:'오늘은 어떤 이야기를 나누고 싶나요?'},
+    '你今晚更需要：被理解、有人陪、笑一下，还是理清下一步？':{'zh-Hant':'你今晚更需要：被理解、有人陪、笑一下，還是理清下一步？',en:'What would help most tonight: feeling understood, having company, laughing, or finding a clearer next step?',ko:'오늘 밤 가장 필요한 것은 무엇인가요? 이해받기, 누군가의 동행, 웃기, 아니면 다음 단계를 정리하기?'}
+  };
+  Object.values(OPENING['zh-CN']).forEach((source,index)=>{const key=Object.keys(OPENING['zh-CN'])[index];bubbleTranslations[source]={'zh-Hant':OPENING['zh-Hant'][key],en:OPENING.en[key],ko:OPENING.ko[key]}});
+
+  function localizeStatic(){
+    const u=UI[currentLanguage]||UI['zh-CN'];
+    document.documentElement.lang=currentLanguage;
+    document.title='Hey Tablo · Multilingual V4.3';
+    const onlineState=document.querySelector('.chatIdentity small');if(onlineState){const nextOnline=`<i class="onlineDot"></i> ${esc(u.online)}`;if(onlineState.innerHTML!==nextOnline)onlineState.innerHTML=nextOnline;}
+    const emptyBubble=document.querySelector('#empty .bubble');if(emptyBubble)setText(emptyBubble,u.hello);
+    const notice=document.querySelector('#mobileOpenNotice');if(notice){setText(notice.querySelector('strong'),u.mobileOpen);setText(notice.querySelector('span'),u.mobileNotice);setText(notice.querySelector('button'),u.gotIt)}
+    const stableButtons=document.querySelectorAll('.stableToolButton');stableButtons.forEach(btn=>{const mode=btn.dataset.stableMode;setText(btn,mode==='input'?u.input:mode==='quick'?u.auto:u.taste)});
+    setText(document.querySelector('.stableQuickHint'),u.autoHint);
+    const stableLabels=document.querySelectorAll('.stableTasteLabel');if(stableLabels[0])setText(stableLabels[0],u.funny);if(stableLabels[1])setText(stableLabels[1],u.comfort);if(stableLabels[2])setText(stableLabels[2],u.reflection);
+    setText(document.querySelector('.stableTasteReset'),u.reset);setText(document.querySelector('.stableTasteApply'),u.apply);
+    const stableInput=document.querySelector('.stableInputForm input');if(stableInput)stableInput.placeholder=u.placeholder;setAttr(document.querySelector('.stableInputForm button'),'aria-label',u.send);
+    document.querySelectorAll('.stableTasteChoices button,.choices button').forEach(button=>{if(button.textContent.trim()==='不限'||button.textContent.trim()==='Any'||button.textContent.trim()==='상관없음')setText(button,u.noLimit)});
+    const oldInput=document.querySelector('#input');if(oldInput)oldInput.placeholder=u.placeholder;setAttr(document.querySelector('#send'),'aria-label',u.send);
+    const langButton=document.querySelector('#languageButton');if(langButton){setText(langButton,u.langButton);setAttr(langButton,'aria-label',u.language)}
+    document.querySelectorAll('#languageMenu [data-language]').forEach(btn=>btn.classList.toggle('active',btn.dataset.language===currentLanguage));
+    setText(document.querySelector('.libraryHeader small'),u.librarySubtitle);setText(document.querySelector('#closeEpisodeLibraryText'),u.done);
+    const search=document.querySelector('#librarySearchInput');if(search)search.placeholder=u.librarySearch;
+    setAttr(document.querySelector('#turnHistoryRail'),'aria-label',u.history);
+    setText(document.querySelector('.notice'),u.localNotice);setText(document.querySelector('.debug summary'),u.debug);
+    const intent=document.querySelector('#intentDebug'),scores=document.querySelector('#scoreDebug');if(intent&&['尚未发送消息','尚未送出訊息','No message sent yet','아직 메시지를 보내지 않았어요'].includes(intent.textContent.trim()))setText(intent,u.notSent);if(scores&&['尚未生成推荐','尚未產生推薦','No recommendation generated yet','아직 추천이 생성되지 않았어요'].includes(scores.textContent.trim()))setText(scores,u.notGenerated);
+    document.querySelectorAll('.bubble.assistant').forEach(bubble=>{const source=Object.keys(bubbleTranslations).find(key=>key===bubble.textContent.trim()||Object.values(bubbleTranslations[key]).includes(bubble.textContent.trim()));if(source)setText(bubble,currentLanguage==='zh-CN'?source:(bubbleTranslations[source][currentLanguage]||source))});
+    localizeRecommendationCards(document);
+  }
+
+  function updateMenuMeta(){
+    const translations=MENU_I18N[currentLanguage]||MENU_I18N['zh-CN'];
+    Object.entries(translations).forEach(([key,[label,description]])=>{if(MENU_LIBRARY_META[key]){MENU_LIBRARY_META[key].label=label;MENU_LIBRARY_META[key].description=description}});
+  }
+
+  function installLocalizedTasteActions(){
+    const legacy=document.querySelector('#recommendByScores');if(legacy)legacy.onclick=()=>sendMessage(text('tasteMessage'));
+    const stable=document.querySelector('.stableTasteApply');if(stable&&!stable.dataset.i18nCapture){stable.dataset.i18nCapture='1';stable.addEventListener('click',event=>{event.preventDefault();event.stopImmediatePropagation();document.querySelectorAll('.stablePanel').forEach(panel=>panel.classList.remove('open'));document.querySelectorAll('.stableToolButton').forEach(btn=>btn.classList.remove('active'));document.querySelector('.stableInputForm input')?.blur();sendMessage(text('tasteMessage'))},true)}
+  }
+
+  function applyLanguage(){
+    if(applyingLanguage)return;applyingLanguage=true;
+    try{updateMenuMeta();localizeStatic();rebuildQuickReplies();installLocalizedTasteActions();if(!document.querySelector('#episodeLibrary')?.hidden){renderLibraryTabs();renderEpisodeLibrary()}}finally{setTimeout(()=>{applyingLanguage=false},0)}
+  }
+  function setLanguage(language){
+    if(!supported.includes(language))return;currentLanguage=language;try{localStorage.setItem('heyTabloLanguage',language)}catch(error){}applyLanguage();
+  }
+  window.heySetLanguage=setLanguage;
+
+  createLanguageControl();applyLanguage();
+  let dynamicLocalizationScheduled=false;
+  const observer=new MutationObserver(()=>{
+    if(applyingLanguage||dynamicLocalizationScheduled)return;
+    dynamicLocalizationScheduled=true;
+    requestAnimationFrame(()=>{
+      dynamicLocalizationScheduled=false;
+      localizeRecommendationCards(document);
+      document.querySelectorAll('.bubble.assistant').forEach(bubble=>{
+        const source=Object.keys(bubbleTranslations).find(key=>key===bubble.textContent.trim()||Object.values(bubbleTranslations[key]).includes(bubble.textContent.trim()));
+        if(source)setText(bubble,currentLanguage==='zh-CN'?source:(bubbleTranslations[source][currentLanguage]||source));
+      });
+    });
+  });
+  observer.observe(document.body,{childList:true,subtree:true});
+  document.querySelector('#librarySearchInput')?.addEventListener('input',()=>setTimeout(renderEpisodeLibrary,0));
+})();
+</script>
 
 </body>
 </html>
