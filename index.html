@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Hey Tablo · Multilingual V4.3</title>
+  <title>Hey Tablo · Multilingual V4.3.2</title>
   <style>
     :root{
       --blue:#0878f9;--blue-dark:#0067e5;--ink:#121212;--muted:#737373;
@@ -2273,6 +2273,112 @@
   @media(max-width:720px){.iosChatHead{grid-template-columns:34px 40px minmax(0,1fr) 31px 34px!important;gap:6px!important}.languageButton{width:30px!important;height:30px!important;border-radius:9px!important;font-size:9px!important}.languageMenu{top:52px;right:8px;min-width:142px}.chatIdentity{min-width:0}.chatIdentity strong,.chatIdentity small{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}}
 </style>
 
+
+<style id="v432-language-icon-style">
+  /* Clear translation-switch icon, without touching the stable input layout */
+  .languageButton{
+    position:relative!important;
+    overflow:visible!important;
+    font-size:0!important;
+    color:transparent!important;
+  }
+  .languageButton::before{
+    content:"A↔文";
+    display:grid;
+    place-items:center;
+    width:25px;
+    height:21px;
+    border:1.5px solid #1f2937;
+    border-radius:6px;
+    color:#1f2937;
+    background:rgba(255,255,255,.78);
+    font-size:8px;
+    font-weight:850;
+    letter-spacing:-.08em;
+    box-shadow:inset 0 1px 0 rgba(255,255,255,.8);
+  }
+  .languageButton::after{
+    content:attr(data-code);
+    position:absolute;
+    right:-3px;
+    bottom:-3px;
+    min-width:16px;
+    height:14px;
+    padding:0 3px;
+    display:grid;
+    place-items:center;
+    border:1px solid rgba(10,132,255,.22);
+    border-radius:5px;
+    background:#eaf3ff;
+    color:#0a84ff;
+    font-size:7px;
+    font-weight:850;
+    line-height:1;
+    box-shadow:0 2px 6px rgba(15,23,42,.1);
+  }
+</style>
+
+
+<style id="v433-keyboard-header-fix-style">
+  /* V4.3.3 · keep Hey Tablo header visible and compact the input above iOS keyboard */
+  @media (max-width:720px){
+    body.heyKeyboardOpen .chat{
+      height:var(--hey-app-height,100dvh) !important;
+      min-height:var(--hey-app-height,100dvh) !important;
+      max-height:var(--hey-app-height,100dvh) !important;
+      transform:translateY(var(--hey-vv-top,0px)) !important;
+    }
+    body.heyKeyboardOpen .iosChatHead{
+      position:relative !important;
+      top:auto !important;
+      flex:0 0 54px !important;
+      min-height:54px !important;
+      z-index:120 !important;
+    }
+    body.heyKeyboardOpen .stream{
+      flex:1 1 auto !important;
+      min-height:0 !important;
+      overscroll-behavior:contain !important;
+    }
+    body.heyKeyboardOpen .stableComposer{
+      flex:0 0 auto !important;
+      padding:2px 4px calc(3px + env(safe-area-inset-bottom)) !important;
+    }
+    body.heyKeyboardOpen .stableComposerShell{
+      border-radius:10px !important;
+    }
+    body.heyKeyboardOpen .stableToolRow,
+    body.heyKeyboardOpen .stablePanel{
+      display:none !important;
+    }
+    body.heyKeyboardOpen .stableInputForm{
+      grid-template-columns:minmax(0,1fr) 32px !important;
+      gap:4px !important;
+      padding:3px !important;
+      align-items:center !important;
+    }
+    body.heyKeyboardOpen .stableInputForm input{
+      box-sizing:border-box !important;
+      height:34px !important;
+      min-height:34px !important;
+      max-height:34px !important;
+      padding:0 10px !important;
+      border-radius:8px !important;
+      font-size:16px !important;
+      line-height:1 !important;
+      -webkit-appearance:none !important;
+      appearance:none !important;
+    }
+    body.heyKeyboardOpen .stableInputForm button{
+      width:32px !important;
+      height:32px !important;
+      min-height:32px !important;
+      border-radius:8px !important;
+      font-size:15px !important;
+    }
+  }
+</style>
+
 </head>
 <body>
   <div class="mobileOpenNotice" id="mobileOpenNotice">
@@ -4190,7 +4296,7 @@ ${b.youtubeUrl}`;
   function localizeStatic(){
     const u=UI[currentLanguage]||UI['zh-CN'];
     document.documentElement.lang=currentLanguage;
-    document.title='Hey Tablo · Multilingual V4.3';
+    document.title='Hey Tablo · Multilingual V4.3.2';
     const onlineState=document.querySelector('.chatIdentity small');if(onlineState){const nextOnline=`<i class="onlineDot"></i> ${esc(u.online)}`;if(onlineState.innerHTML!==nextOnline)onlineState.innerHTML=nextOnline;}
     const emptyBubble=document.querySelector('#empty .bubble');if(emptyBubble)setText(emptyBubble,u.hello);
     const notice=document.querySelector('#mobileOpenNotice');if(notice){setText(notice.querySelector('strong'),u.mobileOpen);setText(notice.querySelector('span'),u.mobileNotice);setText(notice.querySelector('button'),u.gotIt)}
@@ -4201,7 +4307,7 @@ ${b.youtubeUrl}`;
     const stableInput=document.querySelector('.stableInputForm input');if(stableInput)stableInput.placeholder=u.placeholder;setAttr(document.querySelector('.stableInputForm button'),'aria-label',u.send);
     document.querySelectorAll('.stableTasteChoices button,.choices button').forEach(button=>{if(button.textContent.trim()==='不限'||button.textContent.trim()==='Any'||button.textContent.trim()==='상관없음')setText(button,u.noLimit)});
     const oldInput=document.querySelector('#input');if(oldInput)oldInput.placeholder=u.placeholder;setAttr(document.querySelector('#send'),'aria-label',u.send);
-    const langButton=document.querySelector('#languageButton');if(langButton){setText(langButton,u.langButton);setAttr(langButton,'aria-label',u.language)}
+    const langButton=document.querySelector('#languageButton');if(langButton){setText(langButton,u.langButton);setAttr(langButton,'data-code',u.langButton);setAttr(langButton,'aria-label',u.language)}
     document.querySelectorAll('#languageMenu [data-language]').forEach(btn=>btn.classList.toggle('active',btn.dataset.language===currentLanguage));
     setText(document.querySelector('.libraryHeader small'),u.librarySubtitle);setText(document.querySelector('#closeEpisodeLibraryText'),u.done);
     const search=document.querySelector('#librarySearchInput');if(search)search.placeholder=u.librarySearch;
@@ -4247,6 +4353,71 @@ ${b.youtubeUrl}`;
   });
   observer.observe(document.body,{childList:true,subtree:true});
   document.querySelector('#librarySearchInput')?.addEventListener('input',()=>setTimeout(renderEpisodeLibrary,0));
+})();
+</script>
+
+
+<script id="v433-keyboard-header-fix-script">
+(function(){
+  const input=document.querySelector('.stableInputForm input');
+  const composer=document.querySelector('.stableComposer');
+  const stream=document.querySelector('.stream');
+  const vv=window.visualViewport;
+  if(!input||!composer||!stream)return;
+
+  let blurTimer=0;
+
+  function writeViewportVars(){
+    const height=vv?Math.round(vv.height):window.innerHeight;
+    const top=vv?Math.round(vv.offsetTop):0;
+    document.documentElement.style.setProperty('--hey-app-height',height+'px');
+    document.documentElement.style.setProperty('--hey-vv-top',top+'px');
+  }
+
+  function keyboardIsVisible(){
+    if(document.activeElement!==input)return false;
+    if(!vv)return true;
+    return vv.height < window.innerHeight-80 || vv.offsetTop>20;
+  }
+
+  function syncKeyboardState(){
+    writeViewportVars();
+    const open=keyboardIsVisible();
+    document.body.classList.toggle('heyKeyboardOpen',open);
+    composer.classList.toggle('keyboardVisible',open);
+    if(open){
+      requestAnimationFrame(()=>{
+        const dockHeight=Math.round(composer.getBoundingClientRect().height);
+        stream.style.scrollPaddingBottom=(dockHeight+8)+'px';
+      });
+    }
+  }
+
+  input.addEventListener('focus',()=>{
+    clearTimeout(blurTimer);
+    document.body.classList.add('heyKeyboardOpen');
+    composer.classList.add('keyboardVisible');
+    writeViewportVars();
+    requestAnimationFrame(syncKeyboardState);
+    setTimeout(syncKeyboardState,80);
+    setTimeout(syncKeyboardState,240);
+  },true);
+
+  input.addEventListener('blur',()=>{
+    clearTimeout(blurTimer);
+    blurTimer=setTimeout(()=>{
+      document.body.classList.remove('heyKeyboardOpen');
+      composer.classList.remove('keyboardVisible');
+      document.documentElement.style.setProperty('--hey-vv-top','0px');
+      writeViewportVars();
+    },120);
+  },true);
+
+  if(vv){
+    vv.addEventListener('resize',syncKeyboardState,{passive:true});
+    vv.addEventListener('scroll',syncKeyboardState,{passive:true});
+  }
+  window.addEventListener('orientationchange',()=>setTimeout(syncKeyboardState,140),{passive:true});
 })();
 </script>
 
